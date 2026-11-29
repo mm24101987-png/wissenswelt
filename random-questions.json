@@ -1,38 +1,206 @@
 [
   {
     "type": "multiple",
-    "level": 5,
-    "category": "Geschichte",
-    "question": "Die Schlacht von Hastings wurde in welchem ​​Jahr geführt?",
-    "correct_answer": "1066",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Was macht die \"g & quot;Mean in \"g-Man\"?",
+    "correct_answer": "Regierung",
     "incorrect_answers": [
-      "911",
-      "1204",
-      "1420"
+      "Gehen",
+      "Geist",
+      "Geronimo"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Geographie",
+    "question": "Was ist das Land, das Nordamerika und Südamerika verbindet?",
+    "correct_answer": "Isthmus von Panama",
+    "incorrect_answers": [
+      "Isthmus von Suez",
+      "Ural",
+      "Australasien"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Pamina und Papageno sind Charaktere in welcher Mozart -Oper?",
+    "correct_answer": "Die Zauberflöte",
+    "incorrect_answers": [
+      "Die Ehe von Figaro",
+      "Der Impresario",
+      "Die Gans von Kairo"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welche Firma hat das Spiel \"Overwatch\" erstellt und entwickelt.",
+    "correct_answer": "Blizzard Entertainment",
+    "incorrect_answers": [
+      "Ventil",
+      "Hi-Rez Studios",
+      "Getriebesoftware"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Tiere",
+    "question": "Welcher dieser Tiere ist keine Eidechse?",
+    "correct_answer": "Tuatara",
+    "incorrect_answers": [
+      "Komodo Drache",
+      "Gila Monster",
+      "Grüne Leguan"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wer wird zugeschrieben, dass er die erste Videospiel -Osterei der Welt erstellt hat?",
-    "correct_answer": "Warren Robinett",
+    "question": "Welcher Pop -Sänger wurde von Sega gebracht, um die Musik für \"Sonic the Hedgehog 3\" zu produzieren.",
+    "correct_answer": "Michael Jackson",
     "incorrect_answers": [
-      "Julius Smith",
-      "Will Crowther",
-      "Don Woods"
+      "Prinz",
+      "George Michael",
+      "Vanilleeis"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welches Land ist im Ace Combat 5: The Unsung War?",
+    "correct_answer": "Osea",
+    "incorrect_answers": [
+      "Aurelia",
+      "Australien",
+      "Japan"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Welcher Name repräsentiert den Brief \"m & quot;im NATO -phonetischen Alphabet?",
+    "correct_answer": "Mikrofon",
+    "incorrect_answers": [
+      "Matthew",
+      "Markieren",
+      "Max"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In dem britischen Film von 1979 \"Quadrophenia\" & quot;Wie heißt die Küstenstadt, die die Mods besuchen?",
+    "correct_answer": "Brighton",
+    "incorrect_answers": [
+      "Eastbourne",
+      "Mausloch",
+      "Bridlington"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Welches Wort repräsentiert den Buchstaben &#039; t &#039;im NATO -phonetischen Alphabet?",
+    "correct_answer": "Tango",
+    "incorrect_answers": [
+      "Ziel",
+      "Taxi",
+      "Truthahn"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welche Show ist bekannt für die Songs.und \"wir sind die Nummer eins\"?",
+    "correct_answer": "Lazytown",
+    "incorrect_answers": [
+      "Sofia der erste",
+      "Ducktales",
+      "Tom und Jerry"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wer war der Sprachschauspieler für Schlangen in Metal Gear Solid V: Der Phantomschmerz?",
+    "correct_answer": "Kiefer Sutherland",
+    "incorrect_answers": [
+      "David Hayter",
+      "Norman Reedus",
+      "Hideo Kojima"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Die Band Muse hat in welchem ​​Jahr ihr erstes Album, Showbiz, veröffentlicht?",
+    "correct_answer": "1999",
+    "incorrect_answers": [
+      "1998",
+      "2000",
+      "2001"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Wie heißt die Hauptinsel in den Schlachtfeldern von Playerunnown?",
-    "correct_answer": "Erangel",
+    "question": "In dem Film von 1976 &#039; Taxifahrer &#039; Wie viele Waffen hat Travis vom Verkäufer gekauft?",
+    "correct_answer": "4",
     "incorrect_answers": [
-      "Marmela",
-      "Separny",
-      "Lastovo"
+      "2",
+      "6",
+      "1"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Geschichte",
+    "question": "Das Pantheon in Rom wurde verwendet, um den Gott zu verehren?",
+    "correct_answer": "Jeder Gott, den sie wollten",
+    "incorrect_answers": [
+      "Athena",
+      "Zeus",
+      "Sowohl Athena als auch Zeus"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welches Auto ist nicht in \"Bedarf an Geschwindigkeit\" vorgestellt: Hot Puruit 2 & quot;?",
+    "correct_answer": "Toyota MR2",
+    "incorrect_answers": [
+      "Ford Crown Victoria",
+      "BMW Z8",
+      "McLaren F1"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "George Orwell schrieb dieses Buch, das oft als Erklärung über die Aufsicht der Regierung angesehen wird.",
+    "correct_answer": "1984",
+    "incorrect_answers": [
+      "Der alte Mann und das Meer",
+      "Fänger und Roggen",
+      "Einen Spottdrossel töten"
     ]
   },
   {
@@ -50,145 +218,265 @@
   {
     "type": "multiple",
     "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wann hat die letzte Folge von & quot; futurama & quot;Luft vor der Rückkehr im Jahr 2023?",
-    "correct_answer": "4. September 2013",
+    "category": "Sport",
+    "question": "Welches Logo des deutschen Sportswear -Unternehmens ist das Formenstreifen &#039;?",
+    "correct_answer": "Puma",
     "incorrect_answers": [
-      "25. Dezember 2010",
-      "28. März 1999",
-      "4. November 2021"
+      "Nike",
+      "Adidas",
+      "Reebok"
     ]
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "In den 1980er Jahren ermöglichte ein Dienst namens Gameline Benutzer, Spiele auf welche Konsole herunterzuladen?",
-    "correct_answer": "Atari 2600",
+    "level": 1,
+    "category": "Prominente",
+    "question": "Neil Hamburger wird von welchem ​​Komiker gespielt?",
+    "correct_answer": "Gregg Turkington",
     "incorrect_answers": [
-      "Sega Genesis",
-      "Nintendo Entertainment System",
-      "Colecovision"
+      "Nathan Fielder",
+      "Tim Heidecker",
+      "Toddglas"
     ]
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Was ist der Titel der Allman Brothers Band Instrumental, die als Thema der BBC Motoring Show verwendet wird, &#039; Top Gear &#039;?",
-    "correct_answer": "Jessica",
+    "level": 1,
+    "category": "Sport",
+    "question": "In welchem ​​Jahr haben die New Orleans Saints den Super Bowl gewonnen?",
+    "correct_answer": "2010",
     "incorrect_answers": [
-      "Angela",
-      "Erica",
-      "Sandra"
+      "2008",
+      "2009",
+      "2011"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Geschichte",
-    "question": "Wie war der richtige Name des albanischen nationalen Führers Skanderbeg?",
-    "correct_answer": "Gjergj Kastrioti",
-    "incorrect_answers": [
-      "Diturak Zhulati",
-      "ISKANDER BEJKO",
-      "Mirash Krasniki"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
     "category": "Unterhaltung",
-    "question": "In welchem ​​Land macht das Elektronik -Musik Duo \"The Messer\" & quot;Ursprung von?",
-    "correct_answer": "Schweden",
+    "question": "In welchem ​​Manga das \"404 Mädchen\" tat;Von 4chan stammen aus?",
+    "correct_answer": "Yotsuba & amp;!",
     "incorrect_answers": [
-      "Finnland",
-      "Dänemark",
-      "Norwegen"
+      "Azumanga Daioh",
+      "Glücklicher Star",
+      "Klee"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Geschichte",
-    "question": "Welche dieser Einrichtungen war auf der Titanic nicht vorhanden?",
-    "correct_answer": "Ohnmachtraum",
+    "category": "Geographie",
+    "question": "Wie viele Provinzen sind in den Niederlanden?",
+    "correct_answer": "12",
     "incorrect_answers": [
-      "Türkisches Bad",
-      "Zwinger",
-      "Kürbisgericht"
+      "14",
+      "10",
+      "13"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welches von 2 Ventilspielen befindet sich im selben Universum?",
+    "correct_answer": "Halbwertszeit und Portal",
+    "incorrect_answers": [
+      "Portal und 4 tot zurückgelassen",
+      "Halbwertszeit und 4 tot zurückgelassen",
+      "Halbwertszeit und Gegenschlag"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Geographie",
-    "question": "Welche dieser Inselländer befindet sich in der Karibik?",
-    "correct_answer": "Barbados",
+    "question": "Welches Land ist nicht Teil von Skandinavien?",
+    "correct_answer": "Finnland",
     "incorrect_answers": [
-      "Fidschi",
-      "Malediven",
-      "Seychellen"
+      "Norwegen",
+      "Schweden",
+      "Dänemark"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wie heißt in Ducktales der Name der Stadt, in der alle Hauptfiguren leben?",
-    "correct_answer": "Duckburg",
+    "category": "Wissenschaft",
+    "question": "Welche Programmiersprache teilt ihren Namen mit einer Insel in Indonesien?",
+    "correct_answer": "Java",
     "incorrect_answers": [
-      "Entenwing",
-      "Tailspin",
-      "Wingford"
+      "Python",
+      "C",
+      "Jakarta"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Prominente",
+    "question": "Wann wurde Elvis Presley geboren?",
+    "correct_answer": "8. Januar 1935",
+    "incorrect_answers": [
+      "13. Dezember 1931",
+      "18. Juli 1940",
+      "17. April 1938"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Geschichte",
+    "question": "In welchem ​​Jahr wurde die Unabhängigkeitserklärung der Vereinigten Staaten unterzeichnet?",
+    "correct_answer": "1776",
+    "incorrect_answers": [
+      "1775",
+      "1774",
+      "1777"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Welche kanadische Provinz hat Charlottetown als Hauptstadt?",
+    "correct_answer": "Prinz Edward Island",
+    "incorrect_answers": [
+      "Saskatchewan",
+      "Nordwestterritorien",
+      "Ontario"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Welches davon ist kein DLC -Fahrzeug in \"Mario Kart 8\"?",
-    "correct_answer": "Wildes Wiggler",
+    "question": "Welche Stadt war Seamus & quot; Sledge & quot;Cowden von \"Tom Clancy \"'s Rainbow Six Siege & quot;geboren in?",
+    "correct_answer": "John O &#039; Groats",
     "incorrect_answers": [
-      "Knochenrattler",
-      "B Dasher",
-      "300 SL Roadster"
+      "Schlägerei",
+      "Kearvaig",
+      "Talmine"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "In der ursprünglichen \"Super Mario Bros.\", was ist die Beschleunigung von Mario, wenn er im freien Fall war?",
-    "correct_answer": "91,28 m/s^2",
+    "question": "Wie heißt die Stadt, in der Lily und James Potter begraben sind?",
+    "correct_answer": "Godric's MOOLL",
     "incorrect_answers": [
-      "110 m/s^2",
-      "9,42 m/s^2",
-      "4,4 m/s^2"
+      "Hogsmeade",
+      "Ottery St. Catchpole",
+      "Kleiner Hangleton"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Welchen Charakter in der alternativen Zeitleiste in Mortal Kombat war derjenige, der den Shirai Ryu -Clan schlachtete?",
+    "correct_answer": "Quan Chi",
+    "incorrect_answers": [
+      "Sub-Zero",
+      "Sektor",
+      "Shang Tsung"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In dem Roman \"Herr der Ringe\", wie viele Machtringe wurden der Rasse des Menschen gegeben?",
+    "correct_answer": "9",
+    "incorrect_answers": [
+      "5",
+      "11",
+      "13"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "In der Show & quot; Fosters Zuhause für imaginäre Freunde. Welcher Charakter hatte eine Besessenheit mit Basketball?",
-    "correct_answer": "Verwelken",
+    "question": "Was ist das meistverkaufte Album aller Zeiten von 1976 bis 2018?",
+    "correct_answer": "Thriller",
     "incorrect_answers": [
-      "Coco",
-      "MAC",
-      "Käse"
+      "Back to Black",
+      "Abbey Road",
+      "The Dark Side of Moon"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Tiere",
+    "question": "Ein fleischfressendes Tier frisst Fleisch, was frisst ein nukangelöses Tier?",
+    "correct_answer": "Nüsse",
+    "incorrect_answers": [
+      "Nichts",
+      "Obst",
+      "Algen"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher der von & quot; JoJo's bizarren Abenteuer & quot;Nachahmt die Ähnlichkeit einer Tomate nach?",
+    "correct_answer": "Perlenmarmelade",
+    "incorrect_answers": [
+      "Red Hot Chili Pepper",
+      "Creme Starter",
+      "Nusskönig rufen"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Unterhaltung",
-    "question": "In & quot; Sonic the Hedgehog 2 & quot;Was geben Sie für die Sega Genesis im Sound -Testbildschirm auf die Auswahl der geheimen Ebene ein?",
-    "correct_answer": "Der Geburtstag des Lead -Programmierers.",
+    "category": "Allgemeinwissen",
+    "question": "Virtual Reality Company Oculus VR verlor die Mitbegründer von IT 039 bei einem Freak-Autounfall im Jahr 2013?",
+    "correct_answer": "Andrew Scott Reis",
     "incorrect_answers": [
-      "Das erste Veröffentlichungsdatum von \"Sonic the Hedgehog\" & quot;",
-      "Das Date Sonic Team wurde gegründet",
-      "Das erste Veröffentlichungsdatum von \"Sonic the Hedgehog 2 & quot;"
+      "Nate Mitchell",
+      "Jack McCauley",
+      "Palmer Luckey"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Was ist kein spielbares Rennen in \"Final Fantasy XIV: Ein Reich wiedergeboren\"?",
+    "correct_answer": "Hume",
+    "incorrect_answers": [
+      "Miqo &#039; te",
+      "Lalafell",
+      "Roegadyn"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In Göttlichkeit: Erbsünde II, wie heißt der Skelettursprungcharakter?",
+    "correct_answer": "Fane",
+    "incorrect_answers": [
+      "Lohse",
+      "Der rote Prinz",
+      "Es gibt keine Skelettursprungsfiguren"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geschichte",
+    "question": "Welches Datum war der erste Flug des P-40 Warhawk?",
+    "correct_answer": "14. Oktober 1938",
+    "incorrect_answers": [
+      "21. August 1939",
+      "12. Januar 1940",
+      "1. Juni 1939"
     ]
   },
   {
@@ -205,398 +493,110 @@
   },
   {
     "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wie viele Jahreszeiten hat die Science-Fiction-Fernsehsendung \"Stargate Universe\" & quot;haben?",
-    "correct_answer": "2",
-    "incorrect_answers": [
-      "10",
-      "5",
-      "3"
-    ]
-  },
-  {
-    "type": "multiple",
     "level": 5,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Welcher Mond ist der einzige Satellit in unserem Sonnensystem, der eine dichte Atmosphäre besitzt?",
-    "correct_answer": "Titan",
+    "category": "Geschichte",
+    "question": "In welchem ​​Alter war König Henry V, als er starb?",
+    "correct_answer": "35",
     "incorrect_answers": [
-      "Europa",
-      "Miranda",
-      "Callisto"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Wie alt ist das Universum?",
-    "correct_answer": "13,8 Milliarden Jahre",
-    "incorrect_answers": [
-      "4,5 Milliarden Jahre",
-      "7,9 Milliarden Jahre",
-      "16,2 Milliarden Jahre"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Geographie",
-    "question": "Wie heißt die kanadische Nationalhymne?",
-    "correct_answer": "O Kanada",
-    "incorrect_answers": [
-      "O roter Ahorn",
-      "Blattspangte Banner",
-      "Marsch des Puck Drops"
+      "62",
+      "87",
+      "73"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wie heißt der Alligator, den die Simpsons \"getötet\" getötet haben.In der Folge \"töte\" den Alligator und run \"?",
-    "correct_answer": "Kapitän Jack",
+    "question": "Wie heißt der Comic über einen Jungen und einen Tiger, der eigentlich ein ausgestopftes Tier ist?",
+    "correct_answer": "Calvin und Hobbes",
     "incorrect_answers": [
-      "Kapitän Jake",
-      "Kapitän Hector",
-      "Kapitän Flynn"
+      "Winnie the Pooh",
+      "Albert und Pogo",
+      "Erdnüsse"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Wie heißt japanische Militärdiktatoren, die das Land bis zum 12. und 19. Jahrhundert regierten?",
-    "correct_answer": "Shogun",
-    "incorrect_answers": [
-      "Ninja",
-      "Samurai",
-      "Shinobi"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
     "category": "Unterhaltung",
-    "question": "Was ist der Titel des ersten Sherlock Holmes -Buches von Arthur Conan Doyle?",
-    "correct_answer": "Eine Studie in Scharlach",
+    "question": "Welcher der folgenden Schauspieler spielt keine Rolle im Film \"Die üblichen Verdächtigen?\"",
+    "correct_answer": "Steve Buscemi",
     "incorrect_answers": [
-      "Das Zeichen der vier",
-      "Ein Fall von Identität",
-      "Die Taten der Gewinnspiele haw"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Menschliche Zellen haben typischerweise wie viele Kopien jedes Gens?",
-    "correct_answer": "2",
-    "incorrect_answers": [
-      "1",
-      "4",
-      "3"
+      "Kevin Spacey",
+      "Benicio del Toro",
+      "Gabriel Byrne"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Geschichte",
-    "question": "Welcher berühmte Militärkommandant marschierte eine Armee, zu der Kriegselefanten gehörten, über die Alpen während des zweiten punischen Krieges?",
-    "correct_answer": "Hannibal",
+    "question": "Was war William Frederick Cody besser bekannt?",
+    "correct_answer": "Buffalo Bill",
     "incorrect_answers": [
-      "Garmanicus",
-      "Alexander der Große",
-      "Tiberius"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Der Asteroidengürtel befindet sich zwischen den beiden Planeten?",
-    "correct_answer": "Mars und Jupiter",
-    "incorrect_answers": [
-      "Jupiter und Saturn",
-      "Quecksilber und Venus",
-      "Erde und Mars"
+      "Billy das Kind",
+      "Wild Bill Hickok",
+      "Pawnee Bill"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wer war die Inspiration für Cuthbert Calculus in der Tintin -Serie?",
-    "correct_answer": "Auguste Picard",
+    "question": "Wann hat die letzte Folge von & quot; futurama & quot;Luft vor der Rückkehr im Jahr 2023?",
+    "correct_answer": "4. September 2013",
     "incorrect_answers": [
-      "Jacques Piccard",
-      "Will Morris",
-      "J. Cecil Maby"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Welcher griechische Mathematiker lief nackt durch die Straßen von Syrakus, während er \"Eureka\" rief;Nach dem Entdecken des Prinzips der Verschiebung?",
-    "correct_answer": "Archimedes",
-    "incorrect_answers": [
-      "Euklid",
-      "Homer",
-      "Eratosthenes"
+      "25. Dezember 2010",
+      "28. März 1999",
+      "4. November 2021"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wer hat das Videospiel 2011 \"Minecraft\" erstellt?",
-    "correct_answer": "Markus Persson",
+    "category": "Allgemeinwissen",
+    "question": "Das von Pablo Escobar betriebene Drogenkartell entspricht in der südamerikanischen Stadt?",
+    "correct_answer": "Medell & iacute; n",
     "incorrect_answers": [
-      "Jens Bergensten",
-      "Daniel Rosenfeld",
-      "Carl Manneh"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Prominente",
-    "question": "Was wird allgemein als Geburtsdatum von William Shakespeare angesehen?",
-    "correct_answer": "23. April 1564",
-    "incorrect_answers": [
-      "4. Juli 1409",
-      "29. September 1699",
-      "1. Dezember 1750"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "In welchem ​​Kontinent befindet sich das Land Lesotho?",
-    "correct_answer": "Afrika",
-    "incorrect_answers": [
-      "Asien",
-      "Südamerika",
-      "Europa"
+      "Bogot & aacute;",
+      "Quito",
+      "Cali"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Geschichte",
-    "question": "Wer hat Alexander der Große unterrichtet?",
-    "correct_answer": "Aristoteles",
+    "question": "Welches Las Vegas Casino wurde ursprünglich von Mobster Bugsy Siegel gebaut und betrieben?",
+    "correct_answer": "Der Flamingo",
     "incorrect_answers": [
-      "Sokrates",
-      "Plato",
-      "König Philip"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "In \"Avatar: The Last Airbender\", welches Element beginnt Aang zu lernen, nachdem er aufgetaut wurde?",
-    "correct_answer": "Wasser",
-    "incorrect_answers": [
-      "Luft",
-      "Erde",
-      "Feuer"
+      "Der MGM Grand",
+      "Der Sand",
+      "Die Sahara"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Welches Rennen genießt ein Glas warmes Baghol in \"Star Trek\"?",
-    "correct_answer": "Klingon",
+    "question": "Einige der \"gefallenen Reiche\" & quot;Karten von \"Magie: The Gathering\" & quot;Wurden auf dem Rücken von welchem ​​anderen Kartenspiel falsch gedruckt?",
+    "correct_answer": "Wyvern",
     "incorrect_answers": [
-      "Vulkan",
-      "Menschlich",
-      "Botha"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer spricht den Charakter \"Reigen\"?Im englischen Dub of & quot; Mob Psycho 100 & quot;?",
-    "correct_answer": "Chris Niosi",
-    "incorrect_answers": [
-      "Max Mittelman",
-      "Kyle McCarley",
-      "Casey Mongillo"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Schlaksig, funky und klobig sind alle Charaktere in welcher Serie von Nintendo?",
-    "correct_answer": "Donkey Kong",
-    "incorrect_answers": [
-      "Mario",
-      "Kirby",
-      "Zelda"
+      "Pokemon",
+      "Herrschaft",
+      "Yu-gi-oh"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Wie heißt der wissenschaftliche Name von Yoshi in der Serie Super Mario Bros.?",
-    "correct_answer": "T. Yoshisaur Munchakoopas",
+    "question": "Artis Leon Ivey Jr. ist besser als welcher Rap -Künstler bekannt?",
+    "correct_answer": "Coolio",
     "incorrect_answers": [
-      "Yoshi",
-      "T. Yoshisotop Munchakoopas",
-      "Yossy"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "In & quot; zu Love-RU: Dunkelheit \", welcher der Mädchen versuchen, einen Harem für Rito Yuuki zu machen?",
-    "correct_answer": "Momo Deviluke",
-    "incorrect_answers": [
-      "Yami (goldene Dunkelheit)",
-      "Haruna Sairenji",
-      "Mea Kurosaki"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Was ist die Heimatwelt der Eliten von Halo?",
-    "correct_answer": "Sanghelios",
-    "incorrect_answers": [
-      "Te",
-      "Doisac",
-      "Eayn"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer ist der Hauptcharakter in einem Stück?",
-    "correct_answer": "Ruffy",
-    "incorrect_answers": [
-      "Shanks",
-      "Zoro",
-      "Raucher"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Prominente",
-    "question": "Worauf konzentriert sich der Filmemacher Dan Bell normalerweise auf seine Filme?",
-    "correct_answer": "Verlassene Gebäude und tote Einkaufszentren",
-    "incorrect_answers": [
-      "Historische Sehenswürdigkeiten",
-      "Actionfilme",
-      "Dokumentarfilme"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "In welchem ​​Land wurde am 20. Mai 1991 ein Weltrekord von 315 Millionen Wählern für Wahlen ausgewiesen?",
-    "correct_answer": "Indien",
-    "incorrect_answers": [
-      "Vereinigte Staaten von Amerika",
-      "die Sowjetunion",
-      "Polen"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wie viele Sterne gibt es in Super Mario 64?",
-    "correct_answer": "120",
-    "incorrect_answers": [
-      "60",
-      "80",
-      "100"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welches Messinginstrument hat die niedrigste Tonhöhe in einem Orchester?",
-    "correct_answer": "Tuba",
-    "incorrect_answers": [
-      "Trompete",
-      "Saxophon",
-      "Posaune"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Welche dieser Stimmen war keine Wahl für das Haus in \"Das Simpsons Treehouse of Horror\" \"Kurz gesagt, Haus der Whacks?",
-    "correct_answer": "George Clooney",
-    "incorrect_answers": [
-      "Matthew Perry",
-      "Dennis Miller",
-      "Pierce Brosnan"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Fahrzeuge",
-    "question": "Welches japanische Unternehmen ist der weltweit größte Hersteller von Motorrädern?",
-    "correct_answer": "Honda",
-    "incorrect_answers": [
-      "Yamaha",
-      "Suzuki",
-      "Kawasaki"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "Gibraltar, südlich der iberischen Halbinsel, ist ein Gebiet von welchem ​​Westen Europas?",
-    "correct_answer": "Vereinigtes Königreich",
-    "incorrect_answers": [
-      "Spanien",
-      "Portugal",
-      "Frankreich"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Was ist der Untertitel für Gran Turismo 3?",
-    "correct_answer": "A-Spec",
-    "incorrect_answers": [
-      "Meisterschaft",
-      "Fahren",
-      "Nitro"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welchen Namen gab Tom Hanks seinem Volleyball -Begleiter im Film \"Cast Away\"?",
-    "correct_answer": "Wilson",
-    "incorrect_answers": [
-      "Freitag",
-      "Jones",
-      "Billy"
+      "Dr. Dre",
+      "Snoop Dogg",
+      "Eis t"
     ]
   }
 ]
