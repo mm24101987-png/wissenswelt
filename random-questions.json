@@ -1,446 +1,326 @@
 [
   {
     "type": "multiple",
-    "level": 1,
-    "category": "Geschichte",
-    "question": "Welches moderne Land ist die Region, die in der Antike als Phrygie bekannt war?",
-    "correct_answer": "Truthahn",
-    "incorrect_answers": [
-      "Syrien",
-      "Griechenland",
-      "Ägypten"
-    ]
-  },
-  {
-    "type": "multiple",
     "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer spricht Max Payne im Spiel 2001 \"Max Payne\"?",
-    "correct_answer": "James McCaffrey",
-    "incorrect_answers": [
-      "Sam Lake",
-      "Troy Baker",
-      "Hideo Kojima"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Welches Unternehmen hat die HoloLens entwickelt?",
-    "correct_answer": "Microsoft",
-    "incorrect_answers": [
-      "HTC",
-      "Oculus",
-      "Tobii"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Was ist die chemische Make -up von Wasser?",
-    "correct_answer": "H20",
-    "incorrect_answers": [
-      "C12H6O2",
-      "CO2",
-      "H"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Was war das erste Spiel im \"Battlefield\" & quot;Serie?",
-    "correct_answer": "Battlefield 1942",
-    "incorrect_answers": [
-      "Battlefield Vietnam",
-      "Schlachtfeld 2",
-      "Schlachtfeld 1"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Als Christopher Columbus nach Amerika segelte, in welcher Region, in dem er ankam?",
-    "correct_answer": "Der Bahamas -Archipel",
-    "incorrect_answers": [
-      "Florida",
-      "Isthmus von Panama",
-      "Nicaragua"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "In welchem ​​Dialog hat sich Sokrates vor dem Gericht von Athen verteidigt?",
-    "correct_answer": "Die Entschuldigung",
-    "incorrect_answers": [
-      "Die Euthyphro",
-      "Die Gesetze",
-      "Die Republik"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "\"Exile\" \"\"und \"Offenbarungen\" & quot;Waren die dritten und vierten Raten von welcher PC -Spielserie?",
-    "correct_answer": "Myst",
-    "incorrect_answers": [
-      "Schauer",
-      "Untergang",
-      "Tropico"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Tiere",
-    "question": "Ein fleischfressendes Tier frisst Fleisch, was frisst ein nukangelöses Tier?",
-    "correct_answer": "Nüsse",
-    "incorrect_answers": [
-      "Nichts",
-      "Obst",
-      "Algen"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "In & quot; starbund & quot;Ist das gleiche wie welche anderen Vermögenswerte?",
-    "correct_answer": "Spookit",
-    "incorrect_answers": [
-      "Petricub",
-      "TRICTUS",
-      "Pyromantel"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wie heißt der letzte Bösewicht in der Manga -Serie \"Bleichmittel\"?",
-    "correct_answer": "Yhwach",
-    "incorrect_answers": [
-      "Juha Bach",
-      "Yuhaba",
-      "Juhabach"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wer ist ein Pionier von \"minimaler Musik\"?in den 1960er Jahren?",
-    "correct_answer": "Steve Reich",
-    "incorrect_answers": [
-      "Wolfgang Amadeus Mozart",
-      "Brian Eno",
-      "Sigur r & oacute; s"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wer hat das Videospiel 2011 \"Minecraft\" erstellt?",
-    "correct_answer": "Markus Persson",
-    "incorrect_answers": [
-      "Jens Bergensten",
-      "Daniel Rosenfeld",
-      "Carl Manneh"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Wie heißt der wissenschaftliche Name des Roten Fuchs?",
-    "correct_answer": "Vulpes Vulpes",
-    "incorrect_answers": [
-      "Vulpes Redus",
-      "Roter Fuchs",
-      "Vulpes Vulpie"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
     "category": "Sport",
-    "question": "Welches Team hat die englische Premier League 2015-16 gewonnen?",
-    "correct_answer": "Leicester City",
+    "question": "Welche Nation hat 2006 die FIFA -Weltmeisterschaft veranstaltet?",
+    "correct_answer": "Deutschland",
     "incorrect_answers": [
-      "Liverpool",
-      "Chelsea",
-      "Manchester United"
+      "Vereinigtes Königreich",
+      "Brasilien",
+      "Südafrika"
     ]
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Mythologie",
-    "question": "Wer hat nach dem ägyptischen Mythos von Osiris Osiris ermordet?",
-    "correct_answer": "Satz",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Wie heißt Genos richtiger Name?",
+    "correct_answer": "♡♪ !?",
     "incorrect_answers": [
-      "Horus",
-      "Ra",
-      "Anhur"
+      "Geno",
+      "Exor",
+      "Schmiede"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "Wie heißt der Hauptcharakter im \"Leben\", ist seltsam \"?",
-    "correct_answer": "Maxine Caulfield",
+    "question": "Wer informiert Mario in Super Mario Bros., dass die Prinzessin in einem anderen Schloss ist?",
+    "correct_answer": "Kröte",
     "incorrect_answers": [
-      "Victoria Chase",
-      "Stella Hill",
-      "Chloe -Preis"
+      "Luigi",
+      "Yoshi",
+      "Bowser"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Spieleentwickler, der \"Call of Duty: Zombies\" erstellt hat \"?",
+    "correct_answer": "Treyarch",
+    "incorrect_answers": [
+      "Vorschlaghammer -Spiele",
+      "Infinity Ward",
+      "Frecher Hund"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Ein Positron ist ein Antipartikel von einem Was?",
-    "correct_answer": "Elektron",
+    "category": "Unterhaltung",
+    "question": "Wie heißt Sids Hund in \"Toy Story\"?",
+    "correct_answer": "Scud",
     "incorrect_answers": [
-      "Neutron",
-      "Proton",
-      "Photon"
+      "Buster",
+      "Schnurrhaare",
+      "Mr. Jones"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Was ist der längste Fluss in Europa?",
+    "correct_answer": "Wolga",
+    "incorrect_answers": [
+      "Donau",
+      "Rhein",
+      "Thames"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Allgemeinwissen",
+    "question": "Welcher der folgenden ist eine vorhandene Familie in \"The Sims\"?",
+    "correct_answer": "Die Goth -Familie",
+    "incorrect_answers": [
+      "Die Familie",
+      "Die Familie Simoleon",
+      "Die stolze Familie"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Marty und Dr. Emmett Brown gehen in den zukünftigen Teil II zu einem zukünftigen Datum?",
+    "correct_answer": "21. Oktober 2015",
+    "incorrect_answers": [
+      "28. August 2015",
+      "20. Juli 2015",
+      "25. Januar 2015"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Townsend Coleman lieferte die Stimme, für die Turtle in der ursprünglichen Serie von \"Teenage Mutant Ninja Turtles\" von 1987 \"?",
+    "correct_answer": "Michelangelo",
+    "incorrect_answers": [
+      "Leonardo",
+      "Donatello",
+      "Raphael"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Was haben die Videospiele, die NO MANN HIME UND MISTIGE Nr. 9 gemeinsam haben?",
+    "correct_answer": "Beide wurden 2013 bekannt gegeben.",
+    "incorrect_answers": [
+      "Beide wurden crowdfunded.",
+      "Beide wurden von Indie Studios entwickelt.",
+      "Beide wurden für die PlayStation 3 veröffentlicht."
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "In welchem ​​Homestuck -Update wurde das Spiel veröffentlicht?",
+    "correct_answer": "25. Oktober 2014",
+    "incorrect_answers": [
+      "13. April 2009",
+      "8. April 2012",
+      "28. August 2003"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Sport",
+    "question": "Welches Tool verleiht es zu einem Vorsprung des Last-Stone-Vorteils am Ende des Curlings?",
+    "correct_answer": "Hammer",
+    "incorrect_answers": [
+      "Schlüssel",
+      "Bohren",
+      "Schraubendreher"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welche Fähigkeit hat Prinzessin Sofia die erste von ihrem Amulett, das es ihr ermöglicht, unter Wasser zu atmen?",
+    "correct_answer": "Meerjungfrau -Transformation",
+    "incorrect_answers": [
+      "Künstliche Kiemen",
+      "Blasenkopf",
+      "Bubble Shield"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In dem britischen Film von 1979 \"Quadrophenia\" & quot;Wie heißt die Küstenstadt, die die Mods besuchen?",
+    "correct_answer": "Brighton",
+    "incorrect_answers": [
+      "Eastbourne",
+      "Mausloch",
+      "Bridlington"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welches Lied in Drake &#039; S & quot; Ansichten & quot;Funktioniert zu Zukunft?",
+    "correct_answer": "Grammys",
+    "incorrect_answers": [
+      "Zu gut",
+      "Treu",
+      "Popstil"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Geschichte",
-    "question": "Die Schlacht von Hastings wurde in welchem ​​Jahr geführt?",
-    "correct_answer": "1066",
+    "question": "Wer ist der Schöpfer des Erfrischungsgetränks, Dr. Pepper?",
+    "correct_answer": "Charles Alderton",
     "incorrect_answers": [
-      "911",
-      "1204",
-      "1420"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches Wahrzeichen von Toronto wurde auf der Cover Art of Canadian Rapper Drake's 2016 Album & Quot; Views & Quot;?",
-    "correct_answer": "CN -Turm",
-    "incorrect_answers": [
-      "Allan Gardens",
-      "Union Station",
-      "Prinz von Wales Theater"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Politik",
-    "question": "Wie heißt Niccol & Ograve;Die Arbeit von Machiavelli, die argumentierte, dass effektive Führungskräfte ihre Gegner um jeden Preis zerstören mussten?",
-    "correct_answer": "Der Prinz",
-    "incorrect_answers": [
-      "Die Vergewaltigung von Lucrece",
-      "Wille zur Macht",
-      "LOVE &#039 ;'s Labors verloren"
+      "James Wellington",
+      "Johnson Hinsin",
+      "Boris Heviltik"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "Wie viele Jahreszeiten hat die Science-Fiction-Fernsehsendung \"Stargate Universe\" & quot;haben?",
-    "correct_answer": "2",
+    "question": "Beenden Sie diese Texte aus dem Song & Quot; Panda & quot;von Desiigner: \"Ich habe Broads in _______\".",
+    "correct_answer": "Atlanta",
     "incorrect_answers": [
-      "10",
-      "5",
-      "3"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Jahr war Clint Eastwood als Inspektor Harry Callahan im Film \"Dirty Harry\"?",
-    "correct_answer": "1971",
-    "incorrect_answers": [
-      "1975",
-      "1983",
-      "1969"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "In der \"Call of Duty: Zombies\" & quot;Map & quot; Origins & quot; wie viele nummerierte Power -Generatoren gibt es?",
-    "correct_answer": "6",
-    "incorrect_answers": [
-      "8",
-      "5",
-      "3"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welchen Hanna-Barbera-Cartoon-Charakter reiste mit einem Hundebegleiter namens Beegle Beagle?",
-    "correct_answer": "Traubenaffen",
-    "incorrect_answers": [
-      "Boss Gator",
-      "Wally Gator",
-      "Yogibär"
+      "Savanne",
+      "Augusta",
+      "Marietta"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Wissenschaft & amp;Natur",
-    "question": "Was ist die chemische Formel für Ammoniak?",
-    "correct_answer": "NH3",
+    "question": "Wer hat in den 1950er Jahren den ersten erfolgreichen Polio -Impfstoff entwickelt?",
+    "correct_answer": "Jonas Salk",
     "incorrect_answers": [
-      "CO2",
-      "NO3",
-      "CH4"
+      "John F. Enders",
+      "Thomas Weller",
+      "Frederick Robbins"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In den 1980er Jahren ermöglichte ein Dienst namens Gameline Benutzer, Spiele auf welche Konsole herunterzuladen?",
+    "correct_answer": "Atari 2600",
+    "incorrect_answers": [
+      "Sega Genesis",
+      "Nintendo Entertainment System",
+      "Colecovision"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Allgemeinwissen",
-    "question": "Sciophobie ist die Angst vor was?",
-    "correct_answer": "Schatten",
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Welche der folgenden Aussagen ist kein echtes Element?",
+    "correct_answer": "Vitrainium",
     "incorrect_answers": [
-      "Essen",
-      "Helle Lichter",
-      "Transport"
+      "Praseodym",
+      "Hsium",
+      "Lutetium"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Wie viele Provinzen sind in den Niederlanden?",
+    "correct_answer": "12",
+    "incorrect_answers": [
+      "14",
+      "10",
+      "13"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Technik",
+    "question": "Welche Supercar -Firma stammt aus Schweden?",
+    "correct_answer": "Koenigsegg",
+    "incorrect_answers": [
+      "Bugatti",
+      "Lamborghini",
+      "McLaren"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie hieß das Wu-Tang-Clan-Album Martin Shkreli für 2 Millionen Dollar?",
+    "correct_answer": "Es war einmal in Shaolin",
+    "incorrect_answers": [
+      "Ein besseres Morgen",
+      "8 Diagramme",
+      "Die Saga geht weiter"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "Grant Gustin spielt welchen Superhelden in der gleichnamigen CW -Show?",
-    "correct_answer": "Der Blitz",
+    "question": "Wo findet der ursprüngliche Freitag, den 13. Film, statt?",
+    "correct_answer": "Camp Crystal Lake",
     "incorrect_answers": [
-      "Der Pfeil",
-      "Schwarzer Kanarienvogel",
-      "Draufgänger"
+      "Packanack",
+      "Higgins Haven",
+      "Camp Forest Green"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Wie heißt in der TF2 -Überlieferung die jüngeren Schwestern der Schweren?",
-    "correct_answer": "Yana und Bronislava",
+    "question": "Welches dieser Charaktere stammt aus \"Legendz: Tale of the Dragon Kings\"?",
+    "correct_answer": "Schiron",
     "incorrect_answers": [
-      "Gaba und Anna",
-      "Yanna und Gaba",
-      "Anna und Bronislava"
+      "Jack",
+      "Axia",
+      "Trommel"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wer ist der Sänger der Lumineer?",
-    "correct_answer": "Wesley Schultz",
+    "question": "Wie heißt der Roboter im Science -Fiction -Film Classic von 1951 &#039; Der Tag, an dem die Erde still stand &#039;?",
+    "correct_answer": "Gort",
     "incorrect_answers": [
-      "Jeremiah Fraites",
-      "Jay van Dyke",
-      "Neyla Pekarek"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Fahrzeuge",
-    "question": "Welcher Motor ist im Lexus SC400?",
-    "correct_answer": "1UZ-FE",
-    "incorrect_answers": [
-      "2jz-gte",
-      "7m-gte",
-      "5m-GE"
+      "Robby",
+      "Koloss",
+      "Kasten"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Fahrzeuge",
-    "question": "In welchem ​​der folgenden Fahrzeuge verfügte am Basismodell ein volles Glasdach?",
-    "correct_answer": "Renault Avantime",
+    "category": "Geschichte",
+    "question": "Wer war 1871 der erste Kanzler eines vereinten Deutschlands?",
+    "correct_answer": "Otto von Bismarck",
     "incorrect_answers": [
-      "Chevy Volt",
-      "Mercedes-Benz A-Klasse",
-      "Honda Odyssey"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welcher dieser Künstler war kein Mitglied der Dancehall Group Major Lazer?",
-    "correct_answer": "Skrillex",
-    "incorrect_answers": [
-      "Diplo",
-      "Jillionaire",
-      "Walshy Fire"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Welche dieser Stimmen war keine Wahl für das Haus in \"Das Simpsons Treehouse of Horror\" \"Kurz gesagt, Haus der Whacks?",
-    "correct_answer": "George Clooney",
-    "incorrect_answers": [
-      "Matthew Perry",
-      "Dennis Miller",
-      "Pierce Brosnan"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "In welchem ​​Land wurde am 20. Mai 1991 ein Weltrekord von 315 Millionen Wählern für Wahlen ausgewiesen?",
-    "correct_answer": "Indien",
-    "incorrect_answers": [
-      "Vereinigte Staaten von Amerika",
-      "die Sowjetunion",
-      "Polen"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Was war Britney Spears &#039;Debüt Single?",
-    "correct_answer": "... Baby noch einmal",
-    "incorrect_answers": [
-      "Hoppla! ... Ich habe es wieder getan",
-      "(Du machst mich) verrückt",
-      "Giftig"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Was ist der richtige Begriff für das Metallobjekt zwischen der CPU und dem CPU -Lüfter innerhalb eines Computersystems?",
-    "correct_answer": "Kühlkörper",
-    "incorrect_answers": [
-      "CPU -Ablagerung",
-      "Temperaturdecipator",
-      "Wärmeentlüftung"
+      "Kaiser Wilhelm",
+      "Friedrich der 2.",
+      "Robert Koch"
     ]
   },
   {
@@ -458,121 +338,229 @@
   {
     "type": "multiple",
     "level": 3,
-    "category": "Unterhaltung",
-    "question": "Saul Hudson (Slash) der Band Guns N &#039;Roses ist dafür bekannt, welche Art von Gitarre zu spielen?",
-    "correct_answer": "Les Paul Standard",
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Was studieren Sie, wenn Sie Entomologie studieren?",
+    "correct_answer": "Insekten",
     "incorrect_answers": [
-      "Fender Stratocaster",
-      "LSL -Mischling",
-      "Gretsch Falcon"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft",
-    "question": "Wie viele Werte kann ein einzelnes Byte darstellen?",
-    "correct_answer": "256",
-    "incorrect_answers": [
-      "8",
-      "1",
-      "1024"
+      "Menschen",
+      "das Gehirn",
+      "Fisch"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wie viele einzigartige Artikel macht \"Borderlands 2 & quot;Anspruch haben zu haben?",
-    "correct_answer": "87 Bazillion",
+    "question": "Welche japanische Musikgruppe wurde gegründet, um Themenmusik für die Anime & quot; schuldige Krone zu produzieren.",
+    "correct_answer": "Egoist",
     "incorrect_answers": [
-      "87 Millionen",
-      "87 Billionen",
-      "87 Gazillion"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wie lautet in Digimon der japanische Name für die endgültige Evolutionsbühne?",
-    "correct_answer": "Ultimativ",
-    "incorrect_answers": [
-      "Mega",
-      "Erwachsene",
-      "Champion"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wie viele Studioalben haben die Heavy Metal -Band, &#039; Metallica &#039;veröffentlicht in der Zeit zwischen 1983 und 2016?",
-    "correct_answer": "10",
-    "incorrect_answers": [
-      "7",
-      "9",
-      "12"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Fahrzeuge",
-    "question": "Welches Tiermerkmal auf dem Logo für Abarth, die Motorsport -Division von Fiat?",
-    "correct_answer": "Skorpion",
-    "incorrect_answers": [
-      "Schlange",
-      "Stier",
-      "Pferd"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "Welche Insel auf den Kanarischen Inseln war Szene einer der schlimmsten Luftkatastrophen in der Geschichte mit der Kollision von zwei Jumbo -Jets?",
-    "correct_answer": "Teneriffa",
-    "incorrect_answers": [
-      "Fuerteventura",
-      "Gran Canaria",
-      "Maui"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Als Donkey Kong im Landesland starb.Episode \"Es ist ein wundervolles Leben\" Wer war sein Schutzengel?",
-    "correct_answer": "Eddie der gemeine alte Yeti",
-    "incorrect_answers": [
-      "Kiddy Kong",
-      "Diddy Kong",
-      "König K. Rool"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Wie heißt japanische Militärdiktatoren, die das Land bis zum 12. und 19. Jahrhundert regierten?",
-    "correct_answer": "Shogun",
-    "incorrect_answers": [
-      "Ninja",
-      "Samurai",
-      "Shinobi"
+      "Gänsehaus",
+      "Babymetal",
+      "Garnidelia"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Welches der folgenden Spiele war nicht in der Orange Box von Valve enthalten?",
-    "correct_answer": "Gegenstrike",
+    "question": "Im \"Jurassic Park\" & quot;Universum, was war der erste Dinosaurier, der 1986 von Ingen klonte?",
+    "correct_answer": "Velociraptor",
     "incorrect_answers": [
-      "Portal",
-      "Halbwertszeit 2: Folge zwei",
-      "Team Festung 2"
+      "Triceratops",
+      "Troodon",
+      "Brachiosaurus"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher dieser Künstler war kein Mitglied der Dancehall Group Major Lazer?",
+    "correct_answer": "Skrillex",
+    "incorrect_answers": [
+      "Diplo",
+      "Jillionaire",
+      "Walshy Fire"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Was steht im Zentrum unserer Galaxie?",
+    "correct_answer": "Ein schwarzes Loch",
+    "incorrect_answers": [
+      "Ein Wurmloch",
+      "Eine Supernova",
+      "Ein Quasar"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Politik",
+    "question": "Wie heißt Niccol & Ograve;Die Arbeit von Machiavelli, die argumentierte, dass effektive Führungskräfte ihre Gegner um jeden Preis zerstören mussten?",
+    "correct_answer": "Der Prinz",
+    "incorrect_answers": [
+      "Die Vergewaltigung von Lucrece",
+      "Wille zur Macht",
+      "LOVE &#039 ;'s Labors verloren"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher der folgenden Schauspieler spielt keine Rolle im Film \"Die üblichen Verdächtigen?\"",
+    "correct_answer": "Steve Buscemi",
+    "incorrect_answers": [
+      "Kevin Spacey",
+      "Benicio del Toro",
+      "Gabriel Byrne"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Wissenschaft",
+    "question": "Wofür steht Midi im Computer?",
+    "correct_answer": "Digitale Schnittstelle für Musikinstrumente",
+    "incorrect_answers": [
+      "Musikalische Schnittstelle digitaler Instrumente",
+      "Modulare Schnittstelle digitaler Instrumente",
+      "Datenschnittstelle für Musikinstrumente"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Wie heißt das Mixtape 2016, das der venezolanische elektronische Produzent Arca veröffentlicht hat?",
+    "correct_answer": "Entra & ntilde; as",
+    "incorrect_answers": [
+      "& amp; & amp; & amp; & amp; & amp;",
+      "Schaf",
+      "Xen"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welchen Namen hat \"Mario\", von \"Super Mario Brothers\", ursprünglich?",
+    "correct_answer": "Ossan",
+    "incorrect_answers": [
+      "Jumpman",
+      "Mr. Video",
+      "Mario"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Nachname der primären weiblichen Protagonisten von Final Fantasy VIII?",
+    "correct_answer": "Herzlich",
+    "incorrect_answers": [
+      "Loire",
+      "Almasy",
+      "Trepe"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Johnny Depp gab sein Debüt mit großen Bildschirmen in welchem ​​Film?",
+    "correct_answer": "Ein Albtraum in der Elm Street",
+    "incorrect_answers": [
+      "Mein blutiger Valentine",
+      "Halloween",
+      "Freitag, den 13."
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "In & quot; starbund & quot;Ist das gleiche wie welche anderen Vermögenswerte?",
+    "correct_answer": "Spookit",
+    "incorrect_answers": [
+      "Petricub",
+      "TRICTUS",
+      "Pyromantel"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wer leitete die Filme \"Pulp Fiction\", \"Reservoir Dogs\" & quot;und \"Django Unchained\"?",
+    "correct_answer": "Quentin Tarantino",
+    "incorrect_answers": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "James Cameron"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Was ist der Vorteil, der in der \"Call of Duty\" eingeführt wurde: Zombies & quot;Karte, \"Mob der Toten\"?",
+    "correct_answer": "Elektrische Kirsche",
+    "incorrect_answers": [
+      "Schnelle Wiederbelebung",
+      "Geierhilfe",
+      "Grabstein"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft",
+    "question": "In der Programmiersprache \"Python\", welche dieser Aussagen würde den String \"Hello World\" anzeigen?korrekt?",
+    "correct_answer": "print (\"Hallo Welt\")",
+    "incorrect_answers": [
+      "console.log (\"Hallo Welt\")",
+      "Echo & quot; Hallo Welt & quot;",
+      "printf (\"Hallo Welt\")"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Prominente",
+    "question": "Paul McCartney hat immer seinen zweiten Vornamen verwendet.Was ist sein wahrer Vorname?",
+    "correct_answer": "James",
+    "incorrect_answers": [
+      "John",
+      "Jack",
+      "Justin"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welches Wahrzeichen von Toronto wurde auf der Cover Art of Canadian Rapper Drake's 2016 Album & Quot; Views & Quot;?",
+    "correct_answer": "CN -Turm",
+    "incorrect_answers": [
+      "Allan Gardens",
+      "Union Station",
+      "Prinz von Wales Theater"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Sport",
+    "question": "Wie viele Fußballspieler sollten gleichzeitig auf dem Feld sein?",
+    "correct_answer": "22",
+    "incorrect_answers": [
+      "20",
+      "24",
+      "26"
     ]
   },
   {
@@ -589,14 +577,26 @@
   },
   {
     "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Was ist die atomare Kohlenstoffmasse?",
-    "correct_answer": "12",
+    "level": 5,
+    "category": "Geschichte",
+    "question": "Wer hat den \"Flying Shuttle\" erfunden?1738;Eine der wichtigsten Entwicklungen bei der Industrialisierung des Webens?",
+    "correct_answer": "John Kay",
     "incorrect_answers": [
-      "14",
-      "16",
-      "10"
+      "James Hargreaves",
+      "Richard Arkwright",
+      "John Deere"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In & quot; Resident Evil 2 & quot; welches Virus wurde William Birkin mutiert?",
+    "correct_answer": "G-Virus",
+    "incorrect_answers": [
+      "T-Virus",
+      "C-Virus",
+      "E-Virus"
     ]
   }
 ]
