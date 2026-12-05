@@ -3,240 +3,324 @@
     "type": "multiple",
     "level": 3,
     "category": "Sport",
-    "question": "Welche Nation hat 2006 die FIFA -Weltmeisterschaft veranstaltet?",
-    "correct_answer": "Deutschland",
+    "question": "Welches Logo des deutschen Sportswear -Unternehmens ist das Formenstreifen &#039;?",
+    "correct_answer": "Puma",
     "incorrect_answers": [
-      "Vereinigtes Königreich",
-      "Brasilien",
-      "Südafrika"
+      "Nike",
+      "Adidas",
+      "Reebok"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Wie heißt Genos richtiger Name?",
-    "correct_answer": "♡♪ !?",
+    "question": "Welche der folgenden Aussagen ist im Original Doom (1993) kein Cheat -Code?",
+    "correct_answer": "Idclip",
     "incorrect_answers": [
-      "Geno",
-      "Exor",
-      "Schmiede"
+      "IDFA",
+      "Iddqd",
+      "Idspispopd"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wer informiert Mario in Super Mario Bros., dass die Prinzessin in einem anderen Schloss ist?",
-    "correct_answer": "Kröte",
+    "category": "Sport",
+    "question": "Welches Team hat die englische Premier League 2015-16 gewonnen?",
+    "correct_answer": "Leicester City",
     "incorrect_answers": [
-      "Luigi",
-      "Yoshi",
-      "Bowser"
+      "Liverpool",
+      "Chelsea",
+      "Manchester United"
     ]
   },
   {
     "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wie heißt der Spieleentwickler, der \"Call of Duty: Zombies\" erstellt hat \"?",
-    "correct_answer": "Treyarch",
+    "level": 3,
+    "category": "Geschichte",
+    "question": "Der betrügerische Arzt John R. Brinkley hat Anfang des 20. Jahrhunderts großen Ruhm und Reichtum angesammelt. Welchen Service hat er angeboten?",
+    "correct_answer": "Ziegenhoden transplantieren",
     "incorrect_answers": [
-      "Vorschlaghammer -Spiele",
-      "Infinity Ward",
-      "Frecher Hund"
+      "Schweinbluttransfusion",
+      "Kuhlebertransplantation",
+      "Truthahn -Brustimplantate"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Woher stammt die Ananaspflanze?",
+    "correct_answer": "Südamerika",
+    "incorrect_answers": [
+      "Hawaii",
+      "Europa",
+      "Asien"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wie heißt Sids Hund in \"Toy Story\"?",
-    "correct_answer": "Scud",
+    "question": "Welches davon ist kein DLC -Fahrzeug in \"Mario Kart 8\"?",
+    "correct_answer": "Wildes Wiggler",
     "incorrect_answers": [
-      "Buster",
-      "Schnurrhaare",
-      "Mr. Jones"
+      "Knochenrattler",
+      "B Dasher",
+      "300 SL Roadster"
     ]
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "Was ist der längste Fluss in Europa?",
-    "correct_answer": "Wolga",
+    "level": 1,
+    "category": "Geschichte",
+    "question": "Wann wurde Google gegründet?",
+    "correct_answer": "4. September 1998",
     "incorrect_answers": [
-      "Donau",
-      "Rhein",
-      "Thames"
+      "9. Oktober 1997",
+      "12. Dezember 1989",
+      "7. Februar 2000"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In der Show & quot; futurama & quot;Wie heißt der vollständige Name des Fry?",
+    "correct_answer": "Philip J. Fry",
+    "incorrect_answers": [
+      "Fry J. Philip",
+      "Fry Rodr & iacute; Guez",
+      "Philip braten"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Allgemeinwissen",
-    "question": "Welcher der folgenden ist eine vorhandene Familie in \"The Sims\"?",
-    "correct_answer": "Die Goth -Familie",
+    "question": "In \"Battle Cats\", was ist der kritische prozentuale Rate von Moneko / Miss Moneko?",
+    "correct_answer": "15%",
     "incorrect_answers": [
-      "Die Familie",
-      "Die Familie Simoleon",
-      "Die stolze Familie"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Marty und Dr. Emmett Brown gehen in den zukünftigen Teil II zu einem zukünftigen Datum?",
-    "correct_answer": "21. Oktober 2015",
-    "incorrect_answers": [
-      "28. August 2015",
-      "20. Juli 2015",
-      "25. Januar 2015"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Townsend Coleman lieferte die Stimme, für die Turtle in der ursprünglichen Serie von \"Teenage Mutant Ninja Turtles\" von 1987 \"?",
-    "correct_answer": "Michelangelo",
-    "incorrect_answers": [
-      "Leonardo",
-      "Donatello",
-      "Raphael"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Was haben die Videospiele, die NO MANN HIME UND MISTIGE Nr. 9 gemeinsam haben?",
-    "correct_answer": "Beide wurden 2013 bekannt gegeben.",
-    "incorrect_answers": [
-      "Beide wurden crowdfunded.",
-      "Beide wurden von Indie Studios entwickelt.",
-      "Beide wurden für die PlayStation 3 veröffentlicht."
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Homestuck -Update wurde das Spiel veröffentlicht?",
-    "correct_answer": "25. Oktober 2014",
-    "incorrect_answers": [
-      "13. April 2009",
-      "8. April 2012",
-      "28. August 2003"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Sport",
-    "question": "Welches Tool verleiht es zu einem Vorsprung des Last-Stone-Vorteils am Ende des Curlings?",
-    "correct_answer": "Hammer",
-    "incorrect_answers": [
-      "Schlüssel",
-      "Bohren",
-      "Schraubendreher"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welche Fähigkeit hat Prinzessin Sofia die erste von ihrem Amulett, das es ihr ermöglicht, unter Wasser zu atmen?",
-    "correct_answer": "Meerjungfrau -Transformation",
-    "incorrect_answers": [
-      "Künstliche Kiemen",
-      "Blasenkopf",
-      "Bubble Shield"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "In dem britischen Film von 1979 \"Quadrophenia\" & quot;Wie heißt die Küstenstadt, die die Mods besuchen?",
-    "correct_answer": "Brighton",
-    "incorrect_answers": [
-      "Eastbourne",
-      "Mausloch",
-      "Bridlington"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches Lied in Drake &#039; S & quot; Ansichten & quot;Funktioniert zu Zukunft?",
-    "correct_answer": "Grammys",
-    "incorrect_answers": [
-      "Zu gut",
-      "Treu",
-      "Popstil"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Geschichte",
-    "question": "Wer ist der Schöpfer des Erfrischungsgetränks, Dr. Pepper?",
-    "correct_answer": "Charles Alderton",
-    "incorrect_answers": [
-      "James Wellington",
-      "Johnson Hinsin",
-      "Boris Heviltik"
+      "20%",
+      "10%",
+      "25%"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "Beenden Sie diese Texte aus dem Song & Quot; Panda & quot;von Desiigner: \"Ich habe Broads in _______\".",
-    "correct_answer": "Atlanta",
+    "question": "\"Tomb Raider & quot;Icon Lara Croft wurde ursprünglich ...",
+    "correct_answer": "Laura Cruz",
     "incorrect_answers": [
-      "Savanne",
-      "Augusta",
-      "Marietta"
+      "Laura Handwerk",
+      "Laura Croft",
+      "Lara Handwerk"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Wer hat in den 1950er Jahren den ersten erfolgreichen Polio -Impfstoff entwickelt?",
-    "correct_answer": "Jonas Salk",
+    "category": "Politik",
+    "question": "Wer war der 40. Präsident der USA?",
+    "correct_answer": "Ronald Reagan",
     "incorrect_answers": [
-      "John F. Enders",
-      "Thomas Weller",
-      "Frederick Robbins"
+      "Jimmy Carter",
+      "Bill Clinton",
+      "Richard Nixon"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welche Art von Pok & eacute; Mon ist Charizard?",
+    "correct_answer": "Feuer/Fliegen",
+    "incorrect_answers": [
+      "Feuer",
+      "Drachen",
+      "Feuer/Drache"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "In den 1980er Jahren ermöglichte ein Dienst namens Gameline Benutzer, Spiele auf welche Konsole herunterzuladen?",
-    "correct_answer": "Atari 2600",
+    "question": "In welcher Halbwertsweiterung finden Sie Gordon's Bild in einem \"Mitarbeiter des Monats\"?Bilderrahmen?",
+    "correct_answer": "Halbwertszeit: Gegenkraft",
     "incorrect_answers": [
-      "Sega Genesis",
-      "Nintendo Entertainment System",
-      "Colecovision"
+      "Halbwertszeit: Blaue Verschiebung",
+      "Halbwertszeit: Verfall",
+      "Sie hungern"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Welche der folgenden Aussagen ist kein echtes Element?",
-    "correct_answer": "Vitrainium",
+    "category": "Geographie",
+    "question": "Was ist das finnische Wort für \"Finnland\"?",
+    "correct_answer": "Suomi",
     "incorrect_answers": [
-      "Praseodym",
-      "Hsium",
-      "Lutetium"
+      "Eesti",
+      "Magyarorsz & aacute; g",
+      "Sverige"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Menschliche Zellen haben typischerweise wie viele Kopien jedes Gens?",
+    "correct_answer": "2",
+    "incorrect_answers": [
+      "1",
+      "4",
+      "3"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wer schrieb die Batman -Comic -Serie \"The Killing Witz\"?",
+    "correct_answer": "Alan Moore",
+    "incorrect_answers": [
+      "Bill Finger",
+      "Frank Miller",
+      "Jerry Siegel"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Mythologie",
+    "question": "Wer hat nach dem ägyptischen Mythos von Osiris Osiris ermordet?",
+    "correct_answer": "Satz",
+    "incorrect_answers": [
+      "Horus",
+      "Ra",
+      "Anhur"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wer schrieb den jungen erwachsenen Roman \"The Fault in Our Stars\"?",
+    "correct_answer": "John Green",
+    "incorrect_answers": [
+      "Stephenie Meyer",
+      "Suzanne Collins",
+      "Stephen Chbosky"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Fahrzeuge",
+    "question": "Welches der folgenden Länder hat den zivilen Einsatz von Dash -Cams in Autos offiziell verboten?",
+    "correct_answer": "Österreich",
+    "incorrect_answers": [
+      "Vereinigte Staaten",
+      "Tschechien",
+      "Südkorea"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Wann wurde die PlayStation 3 veröffentlicht?",
+    "correct_answer": "11. November 2006",
+    "incorrect_answers": [
+      "8. Januar 2007",
+      "25. Dezember 2007",
+      "16. Juli 2006"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welches Animal Crossing -Spiel war für die Nintendo Wii?",
+    "correct_answer": "Animal Crossing: City Folk",
+    "incorrect_answers": [
+      "Animal Crossing: neues Blatt",
+      "Animal Crossing: Wildwelt",
+      "Animal Crossing: Bevölkerung wächst!"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In Hitman: Blutgeld, wie heißt das Ziel in der Mission \"Tod eines Showman\"?",
+    "correct_answer": "Joseph Clarence",
+    "incorrect_answers": [
+      "Der Swing King",
+      "Maynard John",
+      "Manuel Delgado"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Welches europäische Land ist nicht Teil der EU?",
+    "correct_answer": "Norwegen",
+    "incorrect_answers": [
+      "Litauen",
+      "Irland",
+      "Tschechien"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Der Computerhersteller Compaq wurde 2002 für 25 Milliarden US -Dollar von welchem ​​Unternehmen übernommen?",
+    "correct_answer": "Hewlett-Packard",
+    "incorrect_answers": [
+      "Toshiba",
+      "Asus",
+      "Dell"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Was ist Pikachus National Pok & eacute; Dex -Nummer?",
+    "correct_answer": "#025",
+    "incorrect_answers": [
+      "#001",
+      "#031",
+      "#109"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft",
+    "question": "Welches davon ist der Name für das von der National Security Agency 1993 eingeführte fehlgeschlagene Treuhandel?",
+    "correct_answer": "Clipper -Chip",
+    "incorrect_answers": [
+      "Enigma -Maschine",
+      "Skipjack",
+      "Nautilus"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Geographie",
+    "question": "Welche Farbe hat der Kreis auf der japanischen Flagge?",
+    "correct_answer": "Rot",
+    "incorrect_answers": [
+      "Weiß",
+      "Gelb",
+      "Schwarz"
     ]
   },
   {
@@ -253,230 +337,86 @@
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Technik",
-    "question": "Welche Supercar -Firma stammt aus Schweden?",
-    "correct_answer": "Koenigsegg",
-    "incorrect_answers": [
-      "Bugatti",
-      "Lamborghini",
-      "McLaren"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wie hieß das Wu-Tang-Clan-Album Martin Shkreli für 2 Millionen Dollar?",
-    "correct_answer": "Es war einmal in Shaolin",
-    "incorrect_answers": [
-      "Ein besseres Morgen",
-      "8 Diagramme",
-      "Die Saga geht weiter"
-    ]
-  },
-  {
-    "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "Wo findet der ursprüngliche Freitag, den 13. Film, statt?",
-    "correct_answer": "Camp Crystal Lake",
+    "question": "Grant Gustin spielt welchen Superhelden in der gleichnamigen CW -Show?",
+    "correct_answer": "Der Blitz",
     "incorrect_answers": [
-      "Packanack",
-      "Higgins Haven",
-      "Camp Forest Green"
+      "Der Pfeil",
+      "Schwarzer Kanarienvogel",
+      "Draufgänger"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Sport",
+    "question": "Welche Nation hat 2006 die FIFA -Weltmeisterschaft veranstaltet?",
+    "correct_answer": "Deutschland",
+    "incorrect_answers": [
+      "Vereinigtes Königreich",
+      "Brasilien",
+      "Südafrika"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Welches dieser Charaktere stammt aus \"Legendz: Tale of the Dragon Kings\"?",
-    "correct_answer": "Schiron",
+    "question": "Wie heißt das Lied von Beyonc & Eacute;und Alejandro Fern & Aacute; ndez veröffentlicht 2007?",
+    "correct_answer": "Amor Gitano",
     "incorrect_answers": [
-      "Jack",
-      "Axia",
-      "Trommel"
+      "La Ultima Vez",
+      "Rakete",
+      "Hasta Donde Estes"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wie heißt der Roboter im Science -Fiction -Film Classic von 1951 &#039; Der Tag, an dem die Erde still stand &#039;?",
-    "correct_answer": "Gort",
+    "question": "Marty und Dr. Emmett Brown gehen in den zukünftigen Teil II zu einem zukünftigen Datum?",
+    "correct_answer": "21. Oktober 2015",
     "incorrect_answers": [
-      "Robby",
-      "Koloss",
-      "Kasten"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Wer war 1871 der erste Kanzler eines vereinten Deutschlands?",
-    "correct_answer": "Otto von Bismarck",
-    "incorrect_answers": [
-      "Kaiser Wilhelm",
-      "Friedrich der 2.",
-      "Robert Koch"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Allgemeinwissen",
-    "question": "Virtual Reality Company Oculus VR verlor die Mitbegründer von IT 039 bei einem Freak-Autounfall im Jahr 2013?",
-    "correct_answer": "Andrew Scott Reis",
-    "incorrect_answers": [
-      "Nate Mitchell",
-      "Jack McCauley",
-      "Palmer Luckey"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Was studieren Sie, wenn Sie Entomologie studieren?",
-    "correct_answer": "Insekten",
-    "incorrect_answers": [
-      "Menschen",
-      "das Gehirn",
-      "Fisch"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welche japanische Musikgruppe wurde gegründet, um Themenmusik für die Anime & quot; schuldige Krone zu produzieren.",
-    "correct_answer": "Egoist",
-    "incorrect_answers": [
-      "Gänsehaus",
-      "Babymetal",
-      "Garnidelia"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Im \"Jurassic Park\" & quot;Universum, was war der erste Dinosaurier, der 1986 von Ingen klonte?",
-    "correct_answer": "Velociraptor",
-    "incorrect_answers": [
-      "Triceratops",
-      "Troodon",
-      "Brachiosaurus"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welcher dieser Künstler war kein Mitglied der Dancehall Group Major Lazer?",
-    "correct_answer": "Skrillex",
-    "incorrect_answers": [
-      "Diplo",
-      "Jillionaire",
-      "Walshy Fire"
+      "28. August 2015",
+      "20. Juli 2015",
+      "25. Januar 2015"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Wissenschaft & amp;Natur",
-    "question": "Was steht im Zentrum unserer Galaxie?",
-    "correct_answer": "Ein schwarzes Loch",
+    "question": "Der Asteroidengürtel befindet sich zwischen den beiden Planeten?",
+    "correct_answer": "Mars und Jupiter",
     "incorrect_answers": [
-      "Ein Wurmloch",
-      "Eine Supernova",
-      "Ein Quasar"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Politik",
-    "question": "Wie heißt Niccol & Ograve;Die Arbeit von Machiavelli, die argumentierte, dass effektive Führungskräfte ihre Gegner um jeden Preis zerstören mussten?",
-    "correct_answer": "Der Prinz",
-    "incorrect_answers": [
-      "Die Vergewaltigung von Lucrece",
-      "Wille zur Macht",
-      "LOVE &#039 ;'s Labors verloren"
+      "Jupiter und Saturn",
+      "Quecksilber und Venus",
+      "Erde und Mars"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Welcher der folgenden Schauspieler spielt keine Rolle im Film \"Die üblichen Verdächtigen?\"",
-    "correct_answer": "Steve Buscemi",
+    "question": "Wie alt ist Reinhardt Wilhelm in Overwatch?",
+    "correct_answer": "61",
     "incorrect_answers": [
-      "Kevin Spacey",
-      "Benicio del Toro",
-      "Gabriel Byrne"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft",
-    "question": "Wofür steht Midi im Computer?",
-    "correct_answer": "Digitale Schnittstelle für Musikinstrumente",
-    "incorrect_answers": [
-      "Musikalische Schnittstelle digitaler Instrumente",
-      "Modulare Schnittstelle digitaler Instrumente",
-      "Datenschnittstelle für Musikinstrumente"
+      "59",
+      "65",
+      "62"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "Wie heißt das Mixtape 2016, das der venezolanische elektronische Produzent Arca veröffentlicht hat?",
-    "correct_answer": "Entra & ntilde; as",
+    "question": "Welche der folgenden Spiele in der Legend of Zelda -Franchise wurde vor Nordamerika in Japan veröffentlicht?",
+    "correct_answer": "Die Legende von Zelda: die Minish Cap",
     "incorrect_answers": [
-      "& amp; & amp; & amp; & amp; & amp;",
-      "Schaf",
-      "Xen"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welchen Namen hat \"Mario\", von \"Super Mario Brothers\", ursprünglich?",
-    "correct_answer": "Ossan",
-    "incorrect_answers": [
-      "Jumpman",
-      "Mr. Video",
-      "Mario"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wie heißt der Nachname der primären weiblichen Protagonisten von Final Fantasy VIII?",
-    "correct_answer": "Herzlich",
-    "incorrect_answers": [
-      "Loire",
-      "Almasy",
-      "Trepe"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Johnny Depp gab sein Debüt mit großen Bildschirmen in welchem ​​Film?",
-    "correct_answer": "Ein Albtraum in der Elm Street",
-    "incorrect_answers": [
-      "Mein blutiger Valentine",
-      "Halloween",
-      "Freitag, den 13."
+      "Die Legende von Zelda: Twilight Prinzessin",
+      "Die Legende von Zelda: Spirit Tracks",
+      "Die Legende von Zelda: vier Schwerter"
     ]
   },
   {
@@ -495,108 +435,168 @@
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "Wer leitete die Filme \"Pulp Fiction\", \"Reservoir Dogs\" & quot;und \"Django Unchained\"?",
-    "correct_answer": "Quentin Tarantino",
+    "question": "Welches Nirvana -Album hatte ein nacktes Baby auf dem Cover?",
+    "correct_answer": "Egal",
     "incorrect_answers": [
-      "Martin Scorsese",
-      "Steven Spielberg",
-      "James Cameron"
+      "Bleichen",
+      "In der Gebärmutter",
+      "Incesticid"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Was ist der Vorteil, der in der \"Call of Duty\" eingeführt wurde: Zombies & quot;Karte, \"Mob der Toten\"?",
-    "correct_answer": "Elektrische Kirsche",
+    "question": "Welches Lied in Drake &#039; S & quot; Ansichten & quot;Funktioniert zu Zukunft?",
+    "correct_answer": "Grammys",
     "incorrect_answers": [
-      "Schnelle Wiederbelebung",
-      "Geierhilfe",
-      "Grabstein"
+      "Zu gut",
+      "Treu",
+      "Popstil"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Was ist der Titel des ersten Sherlock Holmes -Buches von Arthur Conan Doyle?",
+    "correct_answer": "Eine Studie in Scharlach",
+    "incorrect_answers": [
+      "Das Zeichen der vier",
+      "Ein Fall von Identität",
+      "Die Taten der Gewinnspiele haw"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Wissenschaft",
-    "question": "In der Programmiersprache \"Python\", welche dieser Aussagen würde den String \"Hello World\" anzeigen?korrekt?",
-    "correct_answer": "print (\"Hallo Welt\")",
+    "question": "Mobile Hardware- und Softwareunternehmen & quot; Blackberry Limited & quot;wurde in welchem ​​Land gegründet?",
+    "correct_answer": "Kanada",
     "incorrect_answers": [
-      "console.log (\"Hallo Welt\")",
-      "Echo & quot; Hallo Welt & quot;",
-      "printf (\"Hallo Welt\")"
+      "Norwegen",
+      "Vereinigte Staaten von Amerika",
+      "Vereinigtes Königreich"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Tiere",
+    "question": "Was ist das kollektive Substantiv für eine Gruppe von Krähen?",
+    "correct_answer": "Mord",
+    "incorrect_answers": [
+      "Pack",
+      "Schar",
+      "Herde"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Prominente",
-    "question": "Paul McCartney hat immer seinen zweiten Vornamen verwendet.Was ist sein wahrer Vorname?",
-    "correct_answer": "James",
+    "category": "Geographie",
+    "question": "Welche dieser amerikanischen Städte hat weniger als 1.000.000 Menschen?",
+    "correct_answer": "San Francisco, Kalifornien",
     "incorrect_answers": [
-      "John",
-      "Jack",
-      "Justin"
+      "Phoenix, Arizona",
+      "San Antonio, Texas",
+      "Philadelphia, Pennsylvania"
     ]
   },
   {
     "type": "multiple",
-    "level": 3,
+    "level": 1,
     "category": "Unterhaltung",
-    "question": "Welches Wahrzeichen von Toronto wurde auf der Cover Art of Canadian Rapper Drake's 2016 Album & Quot; Views & Quot;?",
-    "correct_answer": "CN -Turm",
+    "question": "Wer ist die Hauptheldin des Anime, Full Metal Panic!",
+    "correct_answer": "Kaname Chidori",
     "incorrect_answers": [
-      "Allan Gardens",
-      "Union Station",
-      "Prinz von Wales Theater"
+      "Teletha testarossa",
+      "Melissa Mao",
+      "Kyoko Tokiwa"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Sport",
-    "question": "Wie viele Fußballspieler sollten gleichzeitig auf dem Feld sein?",
-    "correct_answer": "22",
+    "question": "Welches Team hat die meisten Stanley Cups in der NHL gewonnen?",
+    "correct_answer": "Montreal Canadiens",
     "incorrect_answers": [
-      "20",
-      "24",
-      "26"
+      "Chicago Blackhawks",
+      "Toronto Maple Leafs",
+      "Detroit Red Wings"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Wissenschaft",
+    "question": "Was ist das Symbol für die Verschiebung?",
+    "correct_answer": "& Delta; r",
+    "incorrect_answers": [
+      "Dr.",
+      "Dp",
+      "R"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "In \"Toriko\", welcher der folgenden himmlischen Könige hat einen verstärkten Hörsinn?",
-    "correct_answer": "Zebra",
+    "question": "In Breaking Bad, die Initialen W.W.Verweisen Sie auf welche der folgenden?",
+    "correct_answer": "Walter White",
     "incorrect_answers": [
-      "Coco",
-      "Sonnig",
-      "Toriko"
+      "William Wolf",
+      "Willy Wonka",
+      "Wally Walros"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Welches Land im Vereinigten Königreich erscheint nicht auf seiner Flagge, der Union Jack?",
+    "correct_answer": "Wales",
+    "incorrect_answers": [
+      "Schottland",
+      "Irland",
+      "Isle of Wight"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Geschichte",
-    "question": "Wer hat den \"Flying Shuttle\" erfunden?1738;Eine der wichtigsten Entwicklungen bei der Industrialisierung des Webens?",
-    "correct_answer": "John Kay",
+    "category": "Wissenschaft",
+    "question": "Wie heißt Layer 4 des ISO -Modells (Open Systems Interconnection)?",
+    "correct_answer": "Transport",
     "incorrect_answers": [
-      "James Hargreaves",
-      "Richard Arkwright",
-      "John Deere"
+      "Sitzung",
+      "Datenverbindung",
+      "Netzwerk"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welches Kirby -Spiel hat zum ersten Mal Kopierfähigkeiten eingeführt?",
+    "correct_answer": "Kirby's Abenteuer",
+    "incorrect_answers": [
+      "Kirby Super Star",
+      "Kirby's Dream Land 2",
+      "Kirby's Traumland"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "In & quot; Resident Evil 2 & quot; welches Virus wurde William Birkin mutiert?",
-    "correct_answer": "G-Virus",
+    "question": "Welcher Schauspieler spielte die Hauptfigur im Film \"Edward Scissorhands\" von 1990 \"?",
+    "correct_answer": "Johnny Depp",
     "incorrect_answers": [
-      "T-Virus",
-      "C-Virus",
-      "E-Virus"
+      "Clint Eastwood",
+      "Leonardo DiCaprio",
+      "Ben Stiller"
     ]
   }
 ]
