@@ -1,422 +1,86 @@
 [
   {
     "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Was ist im Geometrie -Dash Stufe 13?",
-    "correct_answer": "Elektromanische Abenteuer",
-    "incorrect_answers": [
-      "Theorie von allem",
-      "Clubstep",
-      "Unordnung"
-    ]
-  },
-  {
-    "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wer ist der Hauptprotagonist von \"Ace Combat Zero: The Belkan War\"?",
-    "correct_answer": "Chiffre",
+    "question": "Welches ist kein spielbarer Charakter im Video Game Killer7 von 2005?",
+    "correct_answer": "Frank Smith",
     "incorrect_answers": [
-      "Mobius 1",
-      "Brand",
-      "Pixy"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Geschichte",
-    "question": "Welcher berühmte Militärkommandant marschierte eine Armee, zu der Kriegselefanten gehörten, über die Alpen während des zweiten punischen Krieges?",
-    "correct_answer": "Hannibal",
-    "incorrect_answers": [
-      "Garmanicus",
-      "Alexander der Große",
-      "Tiberius"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches davon ist kein Lied auf den Beatles &#039;1968 Self -Title -Album, auch als White Album bekannt?",
-    "correct_answer": "Zugunsten von Mr. Kite sein!",
-    "incorrect_answers": [
-      "Warum machen wir es nicht auf der Straße?",
-      "Jeder hat etwas zu verbergen, außer mir und meinem Affen zu verbergen",
-      "Die anhaltende Geschichte von Bungalow Bill"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welcher Sanrio -Charakter wurde 1996 eingeführt?",
-    "correct_answer": "Pompompurin",
-    "incorrect_answers": [
-      "Meine Melodie",
-      "Badtz-maru",
-      "Keroppi"
+      "Mask de Smith",
+      "Dan Smith",
+      "Coyote Smith"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "In der \"Pikmin\" & quot;Spiele, welche der folgenden Pikmin -Farben fehlt es, wenn es sich um eine eigene \"Onion\" -Erion handelt.Nest?",
-    "correct_answer": "Lila",
+    "question": "Wie heißt der wissenschaftliche Name von Yoshi in der Serie Super Mario Bros.?",
+    "correct_answer": "T. Yoshisaur Munchakoopas",
     "incorrect_answers": [
-      "Geflügelt",
-      "Blau",
-      "Felsen"
+      "Yoshi",
+      "T. Yoshisotop Munchakoopas",
+      "Yossy"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Geschichte",
-    "question": "Wie alt war Lyndon B. Johnson, als er die Rolle des Präsidenten der Vereinigten Staaten übernahm?",
-    "correct_answer": "55",
+    "category": "Unterhaltung",
+    "question": "In der \"S.T.A.L.K.E.R.\" & quot;Serie, welche dieser Elemente können nicht verwendet werden, um die akkumulierte Strahlung des Spielers zu senken?",
+    "correct_answer": "Radioprotektionsmittel",
     "incorrect_answers": [
-      "50",
-      "60",
-      "54"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "Welche davon ist keine Insel, die Teil der Philippinen ist?",
-    "correct_answer": "Java",
-    "incorrect_answers": [
-      "Luzon",
-      "Mindanao",
-      "Palawan"
+      "Anti-Rad",
+      "Medkit",
+      "Wodka"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Geographie",
-    "question": "Wie heißt die kanadische Nationalhymne?",
-    "correct_answer": "O Kanada",
+    "question": "Wie heißt die Rocky -Region, die den größten Teil Ostkanadas erstreckt?",
+    "correct_answer": "Kanadischer Schild",
     "incorrect_answers": [
-      "O roter Ahorn",
-      "Blattspangte Banner",
-      "Marsch des Puck Drops"
+      "Rocky Mountains",
+      "Appalachische Berge",
+      "Himalaya"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wie heißt der \"Flash & quot;und \"Arrow & quot;Spinoff mit einem Team von Charakteren, die in beiden Shows erschienen sind?",
-    "correct_answer": "Legenden von morgen",
-    "incorrect_answers": [
-      "Helden von morgen",
-      "Die Justice Society of America",
-      "Die Justizgesellschaft"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wann hat die letzte Folge von & quot; futurama & quot;Luft vor der Rückkehr im Jahr 2023?",
-    "correct_answer": "4. September 2013",
-    "incorrect_answers": [
-      "25. Dezember 2010",
-      "28. März 1999",
-      "4. November 2021"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Film von 1994 wurde Roger Ebert berühmt verachtet und sagte, ich hasste gehasste gehasste gehasste Hasser diesen Film \".",
-    "correct_answer": "Norden",
-    "incorrect_answers": [
-      "3 Ninjas treten zurück",
-      "Die Santa -Klausel",
-      "Richie Rich"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Welches der folgenden Raumfahrzeuge hat den Mond nie berührt?",
-    "correct_answer": "Mariner 4",
-    "incorrect_answers": [
-      "Apollo 11",
-      "Luna 2",
-      "Smart-1"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Was haben die Videospiele, die NO MANN HIME UND MISTIGE Nr. 9 gemeinsam haben?",
-    "correct_answer": "Beide wurden 2013 bekannt gegeben.",
-    "incorrect_answers": [
-      "Beide wurden crowdfunded.",
-      "Beide wurden von Indie Studios entwickelt.",
-      "Beide wurden für die PlayStation 3 veröffentlicht."
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
     "category": "Allgemeinwissen",
-    "question": "Welches Zeichen des Tierkreises kommt zwischen Jungfrau und Skorpion?",
-    "correct_answer": "Waage",
+    "question": "Was war der ursprüngliche Slogan von Mountain Dew?",
+    "correct_answer": "Yahoo!Mountain Dew ... es kitzelt Ihre Innereien!",
     "incorrect_answers": [
-      "Zwillinge",
-      "Stier",
-      "Steinbock"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "Was ist die Hauptstadt Australiens?",
-    "correct_answer": "Canberra",
-    "incorrect_answers": [
-      "Sydney",
-      "Melbourne",
-      "Brisbane"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welches Messinginstrument hat die niedrigste Tonhöhe in einem Orchester?",
-    "correct_answer": "Tuba",
-    "incorrect_answers": [
-      "Trompete",
-      "Saxophon",
-      "Posaune"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wann wurde der Garfield-Comic zum ersten Mal veröffentlicht?",
-    "correct_answer": "1978",
-    "incorrect_answers": [
-      "1982",
-      "1973",
-      "1988"
+      "Gib mir einen Tau",
+      "Mach den Tau",
+      "Get &#039;dieses barfußgefühl &#039;trinken &#039;Bergtau"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Alan Reed ist dafür bekannt, die Stimme von welchem ​​Charakter bereitzustellen?",
-    "correct_answer": "Fred Flintstone",
+    "question": "Welcher russische Autor hat den epischen Roman Krieg und Frieden geschrieben?",
+    "correct_answer": "Leo Tolstoy",
     "incorrect_answers": [
-      "Bugs Bunny",
-      "Fangface",
-      "G.I.Joe"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welche Nickelodeon -Spielshow enthielt ein Haus am Set, das die Teilnehmer durchsuchen würden, um versteckte Objekte zu finden?",
-    "correct_answer": "Finder Bewahrer",
-    "incorrect_answers": [
-      "Doppelt wagen",
-      "Nickelodeon -Eingeweide",
-      "Nick Arcade"
+      "Fyodor Dostoyevsky",
+      "Alexander Pushkin",
+      "Vladimir Nabokov"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Geschichte",
-    "question": "Welches Datum war der erste Flug des P-40 Warhawk?",
-    "correct_answer": "14. Oktober 1938",
+    "question": "Was ist das blutigste Ereignis in der Geschichte der Vereinigten Staaten in Bezug auf Opfer?",
+    "correct_answer": "Schlacht von Antietam",
     "incorrect_answers": [
-      "21. August 1939",
-      "12. Januar 1940",
-      "1. Juni 1939"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Welcher griechische Mathematiker lief nackt durch die Straßen von Syrakus, während er \"Eureka\" rief;Nach dem Entdecken des Prinzips der Verschiebung?",
-    "correct_answer": "Archimedes",
-    "incorrect_answers": [
-      "Euklid",
-      "Homer",
-      "Eratosthenes"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Welches Mineral hat die niedrigste Zahl auf der MOHS -Skala?",
-    "correct_answer": "Talk",
-    "incorrect_answers": [
-      "Quarz",
-      "Diamant",
-      "Gips"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Welches dieser Elemente ist ein Metalloid?",
-    "correct_answer": "Antimon",
-    "incorrect_answers": [
-      "Zinn",
-      "Brom",
-      "Rubidium"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches dieser Rammstein -Songs hat zwei offizielle Musikvideos?",
-    "correct_answer": "Du riechst so Darm",
-    "incorrect_answers": [
-      "Du hast",
-      "Benzin",
-      "Mein Teil"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Welches Las Vegas Casino wurde ursprünglich von Mobster Bugsy Siegel gebaut und betrieben?",
-    "correct_answer": "Der Flamingo",
-    "incorrect_answers": [
-      "Der MGM Grand",
-      "Der Sand",
-      "Die Sahara"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Im \"Jurassic Park\" & quot;Universum, was war der erste Dinosaurier, der 1986 von Ingen klonte?",
-    "correct_answer": "Velociraptor",
-    "incorrect_answers": [
-      "Triceratops",
-      "Troodon",
-      "Brachiosaurus"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Jahr wurde Garrys Mod als eigenständiger Titel auf dem Dampfverteilungsdienst von Ventil veröffentlicht?",
-    "correct_answer": "2006",
-    "incorrect_answers": [
-      "2007",
-      "2004",
-      "2003"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "In dem Video-Game-Franchise Kingdom Hearts trägt der Hauptdarsteller eine Waffe mit welcher Form?",
-    "correct_answer": "Schlüssel",
-    "incorrect_answers": [
-      "Schwert",
-      "Stift",
-      "Handy"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Welche dieser Gründerväter der Vereinigten Staaten von Amerika wurde später Präsident?",
-    "correct_answer": "James Monroe",
-    "incorrect_answers": [
-      "Alexander Hamilton",
-      "Samuel Adams",
-      "Roger Sherman"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Was ist die erste Gefangenennummer von Jean Valjean?",
-    "correct_answer": "24601",
-    "incorrect_answers": [
-      "9430",
-      "1729",
-      "32769"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Geschichte",
-    "question": "Welcher dieser Panzer wurde vom Vereinigten Königreich entworfen und betrieben?",
-    "correct_answer": "Tog II",
-    "incorrect_answers": [
-      "M4 Sherman",
-      "Tiger H1",
-      "T-34"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches davon ist kein Ed Sheeran -Album?",
-    "correct_answer": "- -",
-    "incorrect_answers": [
-      "+",
-      "X",
-      "&teilen;"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft",
-    "question": "Welches der folgenden Mobilfunkunternehmen hat in Asien nicht ihren Hauptsitz?",
-    "correct_answer": "Nokia",
-    "incorrect_answers": [
-      "LG -Elektronik",
-      "Samsung",
-      "HTC"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Geschichte",
-    "question": "Welcher berühmte Weltführer ist berühmt für das Sprichwort: \"Lassen Sie sie Kuchen essen\", doch wird gemunkelt, dass er es überhaupt nie gesagt hat?",
-    "correct_answer": "Marie Antoinette",
-    "incorrect_answers": [
-      "Zar Nicholas II",
-      "Elizabeth i",
-      "Henry VIII"
+      "Pearl Harbor",
+      "11. September",
+      "D-Day"
     ]
   },
   {
@@ -434,169 +98,505 @@
   {
     "type": "multiple",
     "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welcher Schauspieler spielt den Charakter \"Tommy Jarvis\" & quot;In & quot; Freitag, den 13.: Das letzte Kapitel & quot;(1984)?",
-    "correct_answer": "Corey Feldman",
+    "category": "Geographie",
+    "question": "Was ist der längste Fluss in Europa?",
+    "correct_answer": "Wolga",
     "incorrect_answers": [
-      "Macaulay Culkin",
-      "Mel Gibson",
-      "Mark Hamill"
+      "Donau",
+      "Rhein",
+      "Thames"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Jahr tat der Manga \"Ping Pong\";Serialisierung beginnen?",
-    "correct_answer": "1996",
+    "category": "Geschichte",
+    "question": "Wie hieß der Spionagering, der den Vereinigten Staaten dazu beitrug, den Unabhängigkeitskrieg zu gewinnen?",
+    "correct_answer": "Culper Ring",
     "incorrect_answers": [
-      "2014",
-      "2010",
-      "2003"
+      "New Yorker Spionagering",
+      "Washingtons Spione",
+      "Unbenannt"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welcher der folgenden Schauspieler spielt keine Rolle im Film \"Die üblichen Verdächtigen?\"",
-    "correct_answer": "Steve Buscemi",
+    "category": "Geographie",
+    "question": "Was ist das fünftgrößte Land von Gebiet?",
+    "correct_answer": "Brasilien",
     "incorrect_answers": [
-      "Kevin Spacey",
-      "Benicio del Toro",
-      "Gabriel Byrne"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer schrieb und inszenierte den Animationsfilm \"temperierte weg\"(2001)?",
-    "correct_answer": "Hayao Miyazaki",
-    "incorrect_answers": [
-      "Isao Takahata",
-      "Mamoru Hosoda",
-      "Hidetaka Miyazaki"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Wie viele Nullen gibt es in einem Googol?",
-    "correct_answer": "100",
-    "incorrect_answers": [
-      "10",
-      "1.000",
-      "1.000.000"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welche Fähigkeit hat Prinzessin Sofia die erste von ihrem Amulett, das es ihr ermöglicht, unter Wasser zu atmen?",
-    "correct_answer": "Meerjungfrau -Transformation",
-    "incorrect_answers": [
-      "Künstliche Kiemen",
-      "Blasenkopf",
-      "Bubble Shield"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wer ist der Horror -Manga -Künstler, der Uzumaki gemacht hat?",
-    "correct_answer": "Junji Ito",
-    "incorrect_answers": [
-      "Kazuo Umezu",
-      "Shintaro Kago",
-      "Sui Ishida"
+      "Vereinigte Staaten",
+      "Australien",
+      "Indien"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
-    "category": "Unterhaltung",
-    "question": "Was ist die Boss -Runde in der \"Call of Duty: Zombies\" & quot;Karte \"fünf\"?",
-    "correct_answer": "Der Pentagon -Dieb",
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Was ist die atomare Kohlenstoffmasse?",
+    "correct_answer": "12",
     "incorrect_answers": [
-      "Höllenhunde",
-      "Sprung von Jacks",
-      "Napalm Zombie"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wann war die erste \"Halbwertszeit\" \"freigegeben?",
-    "correct_answer": "1998",
-    "incorrect_answers": [
-      "2004",
-      "1999",
-      "1997"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welches Spiel wurde nicht über Crowdfunding finanziert?",
-    "correct_answer": "Betreten Sie die Goveon",
-    "incorrect_answers": [
-      "Stadt Salem",
-      "Undertale",
-      "Turmvereinigung"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Welche Fast -Food -Kette hat weltweit die meisten Orte?",
-    "correct_answer": "U -Bahn",
-    "incorrect_answers": [
-      "Starbucks",
-      "MC Donalds",
-      "KFC"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "Wie viele Farben gibt es in einem Regenbogen?",
-    "correct_answer": "7",
-    "incorrect_answers": [
-      "8",
-      "9",
+      "14",
+      "16",
       "10"
     ]
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Welches Unternehmen hat die HoloLens entwickelt?",
-    "correct_answer": "Microsoft",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Was geht ein Funambulist?",
+    "correct_answer": "Ein enges Seil",
     "incorrect_answers": [
-      "HTC",
-      "Oculus",
-      "Tobii"
+      "Glasscherben",
+      "Bälle",
+      "Der Mond"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Geschichte",
+    "question": "Wer hat den \"Flying Shuttle\" erfunden?1738;Eine der wichtigsten Entwicklungen bei der Industrialisierung des Webens?",
+    "correct_answer": "John Kay",
+    "incorrect_answers": [
+      "James Hargreaves",
+      "Richard Arkwright",
+      "John Deere"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In der NBC Show Community, deren Catch-Phrase \"Pop!Pop! & Quot;?",
+    "correct_answer": "Größe",
+    "incorrect_answers": [
+      "Stern brennt",
+      "Leonard",
+      "Senor Chang"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Sport",
+    "question": "Welches Fußballteam gewann die Copa Am & Eacute; Rica Centenario 2016?",
+    "correct_answer": "Chile",
+    "incorrect_answers": [
+      "Argentinien",
+      "Brasilien",
+      "Kolumbien"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "In der Beta -Version des Game & Quot; The Legend of Zelda \", die Spieler haben die Wahl zwischen einem Schwert und welchen anderen Artikeln?",
-    "correct_answer": "Boomerang",
+    "question": "Wenn Sie das Super Mario RPG und ein Nickerchen in einem gemieteten Hotelzimmer spielen, werden Sie neben welchem ​​vertrauten Charakter aufwachen?",
+    "correct_answer": "Link",
     "incorrect_answers": [
-      "Speer",
-      "Schleuder",
-      "Armbrust"
+      "Wario",
+      "Q*Bert",
+      "Solide Schlange"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In den meisten FPS-Videospielen wie Counter-Strike schießt das Schießen, welcher Körperteil am höchsten Schaden anrichtet?",
+    "correct_answer": "Kopf",
+    "incorrect_answers": [
+      "Arm",
+      "Bein",
+      "Brust"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "In der ursprünglichen \"Super Mario Bros.\", was ist die Beschleunigung von Mario, wenn er im freien Fall war?",
+    "correct_answer": "91,28 m/s^2",
+    "incorrect_answers": [
+      "110 m/s^2",
+      "9,42 m/s^2",
+      "4,4 m/s^2"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft",
+    "question": "Welcher dieser Namen war ein tatsächlicher Codename für ein storniertes Microsoft -Projekt?",
+    "correct_answer": "Neptun",
+    "incorrect_answers": [
+      "Enceladus",
+      "Pollux",
+      "Saturn"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Attentäter im ersten \"Hellboy\".Film?",
+    "correct_answer": "Karl RUPRTCHT KROENEN",
+    "incorrect_answers": [
+      "Klaus Werner von Krupt",
+      "Grigori Efimovich Rasputin",
+      "Ilsa Haupstein"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In welchem ​​Film von 1955 spielt Frank Sinatra Nathan Detroit?",
+    "correct_answer": "Jungs und Puppen",
+    "incorrect_answers": [
+      "Anker Awahy",
+      "Von hier zur Ewigkeit",
+      "High Society"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Sport",
+    "question": "In welchem ​​Jahr haben die New Orleans Saints den Super Bowl gewonnen?",
+    "correct_answer": "2010",
+    "incorrect_answers": [
+      "2008",
+      "2009",
+      "2011"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In \"Avatar: The Last Airbender\", welches Element beginnt Aang zu lernen, nachdem er aufgetaut wurde?",
+    "correct_answer": "Wasser",
+    "incorrect_answers": [
+      "Luft",
+      "Erde",
+      "Feuer"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Welche Zahl lautet Porygon-Z im nationalen Pokedex?",
+    "correct_answer": "474",
+    "incorrect_answers": [
+      "376",
+      "432",
+      "589"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Allgemeinwissen",
+    "question": "Was ist das Gewicht einer Goldbar in Fallout: New Vegas?",
+    "correct_answer": "35 Pfund",
+    "incorrect_answers": [
+      "30 Pfund",
+      "40 Pfund",
+      "32,50 Pfund"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Saul Hudson (Slash) der Band Guns N &#039;Roses ist dafür bekannt, welche Art von Gitarre zu spielen?",
+    "correct_answer": "Les Paul Standard",
+    "incorrect_answers": [
+      "Fender Stratocaster",
+      "LSL -Mischling",
+      "Gretsch Falcon"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Welches Zeichen des Tierkreises wird durch die Krabbe dargestellt?",
+    "correct_answer": "Krebs",
+    "incorrect_answers": [
+      "Waage",
+      "Jungfrau",
+      "Schütze"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Welcher der folgenden Kunststoff wird üblicherweise für Fensterrahmen, Dachrinnen und Abflussrohre verwendet?",
+    "correct_answer": "Polyvinylchlorid (PVC)",
+    "incorrect_answers": [
+      "Polyethylen (PE)",
+      "Polypropylen (PP)",
+      "Polystyrol (PS)"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Auf welchem ​​Beatles -Album würden Sie das Lied finden &#039; Eleanor Rigby &#039;?",
+    "correct_answer": "Revolver",
+    "incorrect_answers": [
+      "Helfen!",
+      "Gummi -Seele",
+      "Abbey Road"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welche dieser Bands stammen nicht aus Australien?",
+    "correct_answer": "Das nackte und berühmte",
+    "incorrect_answers": [
+      "Kopie schneiden",
+      "Reich der Sonne",
+      "Zahmpala"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft",
+    "question": "Wie viele Zeptometres befinden sich in einem Femtometer?",
+    "correct_answer": "1.000.000",
+    "incorrect_answers": [
+      "10",
+      "1.000.000.000",
+      "1000"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geschichte",
+    "question": "Der Völkermord Herero wurde in Afrika durch welche der folgenden Kolonialnationen verübt?",
+    "correct_answer": "Deutschland",
+    "incorrect_answers": [
+      "Großbritannien",
+      "Belgien",
+      "Frankreich"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Kunst",
+    "question": "Welche davon ist keine zusätzliche Variation des Farbpurpus?",
+    "correct_answer": "Kobicha",
+    "incorrect_answers": [
+      "Byzanz",
+      "Pomp und Kraft",
+      "Pfalz"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Welcher italienische Automobilhersteller hat 2011 die Mehrheitsbetrieb des US -amerikanischen Automobilherstellers Chrysler erlangt?",
+    "correct_answer": "Fiat",
+    "incorrect_answers": [
+      "Maserati",
+      "Alfa Romeo",
+      "Ferrari"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geschichte",
+    "question": "Wer war 1871 der erste Kanzler eines vereinten Deutschlands?",
+    "correct_answer": "Otto von Bismarck",
+    "incorrect_answers": [
+      "Kaiser Wilhelm",
+      "Friedrich der 2.",
+      "Robert Koch"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In welchem ​​der folgenden Zelda -Spiele war Ganon nicht als Endboss zu sehen?",
+    "correct_answer": "Majoras Maske",
+    "incorrect_answers": [
+      "Ocarina der Zeit",
+      "Schwert in Skyward",
+      "Atem der Wildnis"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "In dem Video-Game-Franchise Kingdom Hearts trägt der Hauptdarsteller eine Waffe mit welcher Form?",
+    "correct_answer": "Schlüssel",
+    "incorrect_answers": [
+      "Schwert",
+      "Stift",
+      "Handy"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Wie hieß das WWF Professional Wrestling Tag -Team, das aus den Wrestlern Axt und Smash bestand?",
+    "correct_answer": "Abriss",
+    "incorrect_answers": [
+      "Das Dreamteam",
+      "Die Bushwhacker",
+      "Die britischen Bulldoggen"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft",
+    "question": "Welches der folgenden Mobilfunkunternehmen hat in Asien nicht ihren Hauptsitz?",
+    "correct_answer": "Nokia",
+    "incorrect_answers": [
+      "LG -Elektronik",
+      "Samsung",
+      "HTC"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Was ist das schwedische Wort für \"Fenster\"?",
+    "correct_answer": "F & oUml; nster",
+    "incorrect_answers": [
+      "H & aring; l",
+      "Sk & auml; rm",
+      "Ruta"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Geschichte",
+    "question": "Im Zweiten Weltkrieg ließen die Vereinigten Staaten 1945 Atombomben auf die beiden japanischen Städte Hiroshima und in welcher anderen Stadt fallen?",
+    "correct_answer": "Nagasaki",
+    "incorrect_answers": [
+      "Kawasaki",
+      "Tokio",
+      "Kagoshima"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In den 1980er Jahren ermöglichte ein Dienst namens Gameline Benutzer, Spiele auf welche Konsole herunterzuladen?",
+    "correct_answer": "Atari 2600",
+    "incorrect_answers": [
+      "Sega Genesis",
+      "Nintendo Entertainment System",
+      "Colecovision"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Geschichte",
+    "question": "An welchem ​​Tag begann der Weltkrieg?",
+    "correct_answer": "28. Juli",
+    "incorrect_answers": [
+      "28. Januar",
+      "28. Juni",
+      "28. April"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Welche kanadische Provinz hat Charlottetown als Hauptstadt?",
+    "correct_answer": "Prinz Edward Island",
+    "incorrect_answers": [
+      "Saskatchewan",
+      "Nordwestterritorien",
+      "Ontario"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wer schrieb den Roman &#039; Angst und Abfälle in Las Vegas &#039;?",
+    "correct_answer": "Hunter S. Thompson",
+    "incorrect_answers": [
+      "F. Scott Fitzgerald",
+      "Henry Miller",
+      "William S. Burroughs"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Wissenschaft",
+    "question": "Welche Firma wurde am 1. April 1976 von Steve Jobs, Steve Wozniak und Ronald Wayne gegründet?",
+    "correct_answer": "Apfel",
+    "incorrect_answers": [
+      "Microsoft",
+      "Atari",
+      "Kommodore"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Fahrzeuge",
+    "question": "In welchem ​​Land ist der Hussarya Supercar, der vom Automobilhersteller hergestellt wurde.",
+    "correct_answer": "Polen",
+    "incorrect_answers": [
+      "China",
+      "Schweden",
+      "Italien"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In Breaking Bad, die Initialen W.W.Verweisen Sie auf welche der folgenden?",
+    "correct_answer": "Walter White",
+    "incorrect_answers": [
+      "William Wolf",
+      "Willy Wonka",
+      "Wally Walros"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "In dem Film von 1976 &#039; Taxifahrer &#039; Wie viele Waffen hat Travis vom Verkäufer gekauft?",
+    "correct_answer": "4",
+    "incorrect_answers": [
+      "2",
+      "6",
+      "1"
     ]
   }
 ]
