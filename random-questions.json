@@ -2,85 +2,61 @@
   {
     "type": "multiple",
     "level": 3,
-    "category": "Technik",
-    "question": "Welche Supercar -Firma stammt aus Schweden?",
-    "correct_answer": "Koenigsegg",
-    "incorrect_answers": [
-      "Bugatti",
-      "Lamborghini",
-      "McLaren"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Wie heißt der wissenschaftliche Name der Kniekappe?",
-    "correct_answer": "Patella",
-    "incorrect_answers": [
-      "Femur",
-      "Foramen Magnum",
-      "Schulterblatt"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Der \"Tag der Niederlage\" \"Serie von Spielen findet in welchem ​​Krieg statt?",
-    "correct_answer": "Zweiten Weltkrieg",
-    "incorrect_answers": [
-      "Erster Weltkrieg",
-      "Vietnamkrieg",
-      "Irakkrieg"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wie heißt der \"Flash & quot;und \"Arrow & quot;Spinoff mit einem Team von Charakteren, die in beiden Shows erschienen sind?",
-    "correct_answer": "Legenden von morgen",
-    "incorrect_answers": [
-      "Helden von morgen",
-      "Die Justice Society of America",
-      "Die Justizgesellschaft"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
     "category": "Allgemeinwissen",
-    "question": "Wie hieß das WWF Professional Wrestling Tag -Team, das aus den Wrestlern Axt und Smash bestand?",
-    "correct_answer": "Abriss",
+    "question": "Welcher davon ist der Name eines japanischen Systems alternativer Medizin, das buchstäblich \"Fingerdruck\" bedeutet \"?",
+    "correct_answer": "Shiatsu",
     "incorrect_answers": [
-      "Das Dreamteam",
-      "Die Bushwhacker",
-      "Die britischen Bulldoggen"
+      "Ukiyo",
+      "Majime",
+      "Ikigai"
     ]
   },
   {
     "type": "multiple",
-    "level": 5,
+    "level": 1,
     "category": "Unterhaltung",
-    "question": "In & quot; es ist immer sonnig in Philadelphia & quot;Wie hieß Franks Wrestling -Persona?",
-    "correct_answer": "Der Müllmann",
+    "question": "In den meisten FPS-Videospielen wie Counter-Strike schießt das Schießen, welcher Körperteil am höchsten Schaden anrichtet?",
+    "correct_answer": "Kopf",
     "incorrect_answers": [
-      "Kriegsvogel",
-      "Tag Mann",
-      "Der Verrückte"
+      "Arm",
+      "Bein",
+      "Brust"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Der ausgestopfte Tiger in Calvin und Hobbes ist nach welchem ​​Philosoph benannt?",
-    "correct_answer": "Thomas Hobbes",
+    "question": "Welcher russische Autor hat den epischen Roman Krieg und Frieden geschrieben?",
+    "correct_answer": "Leo Tolstoy",
     "incorrect_answers": [
-      "David Hobbes",
-      "John Hobbes",
-      "Nathaniel Hobbes"
+      "Fyodor Dostoyevsky",
+      "Alexander Pushkin",
+      "Vladimir Nabokov"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Welches der folgenden Spiele war nicht in der Orange Box von Valve enthalten?",
+    "correct_answer": "Gegenstrike",
+    "incorrect_answers": [
+      "Portal",
+      "Halbwertszeit 2: Folge zwei",
+      "Team Festung 2"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welches Lied in Drake &#039; S & quot; Ansichten & quot;Funktioniert zu Zukunft?",
+    "correct_answer": "Grammys",
+    "incorrect_answers": [
+      "Zu gut",
+      "Treu",
+      "Popstil"
     ]
   },
   {
@@ -98,97 +74,109 @@
   {
     "type": "multiple",
     "level": 5,
-    "category": "Unterhaltung",
-    "question": "In der \"Pikmin\" & quot;Spiele, welche der folgenden Pikmin -Farben fehlt es, wenn es sich um eine eigene \"Onion\" -Erion handelt.Nest?",
-    "correct_answer": "Lila",
+    "category": "Geschichte",
+    "question": "In welchem ​​Jahr wurde die Unabhängigkeitserklärung der Vereinigten Staaten unterzeichnet?",
+    "correct_answer": "1776",
     "incorrect_answers": [
-      "Geflügelt",
-      "Blau",
-      "Felsen"
+      "1775",
+      "1774",
+      "1777"
     ]
   },
   {
     "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft",
-    "question": "Welche Menge an Bits ist üblicherweise einem Byte?",
-    "correct_answer": "8",
+    "level": 3,
+    "category": "Geographie",
+    "question": "In welchem ​​Kontinent befindet sich das Land Lesotho?",
+    "correct_answer": "Afrika",
     "incorrect_answers": [
-      "1",
-      "2",
-      "64"
+      "Asien",
+      "Südamerika",
+      "Europa"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher Film hat James Cameron als Avatar-Film als der Film mit dem höchsten Einfluss aller Zeiten enttäuscht?",
+    "correct_answer": "Titanic",
+    "incorrect_answers": [
+      "Star Wars",
+      "Mit dem Wind weggegangen",
+      "Kiefer"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Wissenschaft & amp;Natur",
-    "question": "Muskelfasern besteht aus Bündeln, die kleine lange Organellen genannt werden?",
-    "correct_answer": "Myofibrillen",
+    "question": "Welcher Mond ist der einzige Satellit in unserem Sonnensystem, der eine dichte Atmosphäre besitzt?",
+    "correct_answer": "Titan",
     "incorrect_answers": [
-      "Epimysium",
-      "Myofilamente",
-      "Myokard"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft",
-    "question": "Wofür steht Midi im Computer?",
-    "correct_answer": "Digitale Schnittstelle für Musikinstrumente",
-    "incorrect_answers": [
-      "Musikalische Schnittstelle digitaler Instrumente",
-      "Modulare Schnittstelle digitaler Instrumente",
-      "Datenschnittstelle für Musikinstrumente"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Was ist das meistverkaufte Album aller Zeiten von 1976 bis 2018?",
-    "correct_answer": "Thriller",
-    "incorrect_answers": [
-      "Back to Black",
-      "Abbey Road",
-      "The Dark Side of Moon"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Was war das Ziel des fehlenden Fluges MH370?",
-    "correct_answer": "Peking",
-    "incorrect_answers": [
-      "Kuala Lumpur",
-      "Singapur",
-      "Tokio"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "Wer hat 1847 die erste Schokoladenbar erfunden?",
-    "correct_answer": "Joseph Fry",
-    "incorrect_answers": [
-      "Andrew Johnson",
-      "John Cadbury",
-      "John Tyler"
+      "Europa",
+      "Miranda",
+      "Callisto"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Geographie",
-    "question": "Welches Land ist nicht Teil von Skandinavien?",
-    "correct_answer": "Finnland",
+    "category": "Unterhaltung",
+    "question": "Welche dieser Stimmen war keine Wahl für das Haus in \"Das Simpsons Treehouse of Horror\" \"Kurz gesagt, Haus der Whacks?",
+    "correct_answer": "George Clooney",
     "incorrect_answers": [
-      "Norwegen",
-      "Schweden",
-      "Dänemark"
+      "Matthew Perry",
+      "Dennis Miller",
+      "Pierce Brosnan"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geschichte",
+    "question": "Wann hat der Bau des Suez -Kanals fertiggestellt?",
+    "correct_answer": "1869",
+    "incorrect_answers": [
+      "1859",
+      "1860",
+      "1850"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geschichte",
+    "question": "Wer war der Anführer der Kommunistischen Partei Jugoslawiens?",
+    "correct_answer": "Josip Broz Tito",
+    "incorrect_answers": [
+      "Karadjordje Petrovic",
+      "Milos Obilic",
+      "Aleksandar Petrovic"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft",
+    "question": "Welche der folgenden Computerkomponenten kann nur mit NAND -Toren erstellt werden?",
+    "correct_answer": "Alu",
+    "incorrect_answers": [
+      "CPU",
+      "RAM",
+      "Registrieren"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher dieser Songs des Künstlers Eminem enthält die Lyric & quot; schön Sie kennenzulernen.Hallo, mein Name ist ... Ich habe meinen Namen vergessen! \"?",
+    "correct_answer": "Regenmann",
+    "incorrect_answers": [
+      "Ohne mich",
+      "Kim",
+      "Square Dance"
     ]
   },
   {
@@ -205,110 +193,146 @@
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Welcher italienische Automobilhersteller hat 2011 die Mehrheitsbetrieb des US -amerikanischen Automobilherstellers Chrysler erlangt?",
-    "correct_answer": "Fiat",
+    "level": 5,
+    "category": "Mythologie",
+    "question": "Welcher nordische Gott hat ein Pferd namens Slepnir?",
+    "correct_answer": "Odin",
     "incorrect_answers": [
-      "Maserati",
-      "Alfa Romeo",
-      "Ferrari"
+      "Thor",
+      "Frigg",
+      "Balder"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Wer hat die Entdeckung von Röntgenaufnahmen gemacht?",
+    "correct_answer": "Wilhelm Conrad r & oUml; ntgen",
+    "incorrect_answers": [
+      "Thomas Alva Edison",
+      "James Watt",
+      "Albert Einstein"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Kunst",
-    "question": "Welche davon ist keine zusätzliche Variation des Farbpurpus?",
-    "correct_answer": "Kobicha",
-    "incorrect_answers": [
-      "Byzanz",
-      "Pomp und Kraft",
-      "Pfalz"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Welcher griechische Mathematiker lief nackt durch die Straßen von Syrakus, während er \"Eureka\" rief;Nach dem Entdecken des Prinzips der Verschiebung?",
-    "correct_answer": "Archimedes",
-    "incorrect_answers": [
-      "Euklid",
-      "Homer",
-      "Eratosthenes"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
     "category": "Unterhaltung",
-    "question": "Welche der folgenden Figuren ist ein Charakter im Videospielschicksal?",
-    "correct_answer": "Cayde-6",
+    "question": "Welche dieser Charaktere erschien in Marvel vs Capcom: Infinite?",
+    "correct_answer": "Firebrand",
     "incorrect_answers": [
-      "Ostrava von Boletaria",
-      "Mordecai der Jäger",
-      "Leon S. Kennedy"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welchen besonderen Gegenstand hat die Schöpfer von Karten gegen die Menschheit für ihr Black Friday Pack gemacht?",
-    "correct_answer": "Stierkot",
-    "incorrect_answers": [
-      "Eine Kartenerweiterung",
-      "Ein rassistisches Spielzeug",
-      "Katzenurin"
+      "Vielfraß",
+      "Dr. Doom",
+      "Jill Valentine"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "In den meisten FPS-Videospielen wie Counter-Strike schießt das Schießen, welcher Körperteil am höchsten Schaden anrichtet?",
-    "correct_answer": "Kopf",
+    "question": "Welches Nirvana -Album hatte ein nacktes Baby auf dem Cover?",
+    "correct_answer": "Egal",
     "incorrect_answers": [
-      "Arm",
-      "Bein",
-      "Brust"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "Was würde ein Herr in vergangenen Zeiten in seiner FOB -Tasche halten?",
-    "correct_answer": "Betrachten",
-    "incorrect_answers": [
-      "Geld",
-      "Schlüssel",
-      "Notizbuch"
+      "Bleichen",
+      "In der Gebärmutter",
+      "Incesticid"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Cryoshell, bekannt für \", kriecht in meiner Seele\" \"Hat die Werbemusik für welches Lego -Thema?",
-    "correct_answer": "Bionikel",
+    "question": "Einer der frühen Prototypen des Sega Dreamcast -Controllers ähnelte der der folgenden?",
+    "correct_answer": "Fernseh -Fernbedienung",
     "incorrect_answers": [
-      "Heldenfabrik",
-      "Ben 10 Außerirdische Kraft",
-      "Star Wars"
+      "Tablette",
+      "Fön",
+      "Flip -Telefon"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In der \"S.T.A.L.K.E.R.\" & quot;Serie, welche dieser Elemente können nicht verwendet werden, um die akkumulierte Strahlung des Spielers zu senken?",
+    "correct_answer": "Radioprotektionsmittel",
+    "incorrect_answers": [
+      "Anti-Rad",
+      "Medkit",
+      "Wodka"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Prominente",
+    "question": "Wie alt war Muhammad Ali, als er starb?",
+    "correct_answer": "74",
+    "incorrect_answers": [
+      "61",
+      "Er lebt noch",
+      "56"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Geographie",
-    "question": "Wo befindet sich Hadrians Wand?",
-    "correct_answer": "Carlisle, England",
+    "question": "Wie hoch waren in der Global Peace Index -Umfrage 2016 von 163 Ländern die Vereinigten Staaten von Amerika eingestuft?",
+    "correct_answer": "103",
     "incorrect_answers": [
-      "Rom, Italien",
-      "Alexandria, Ägypten",
-      "Dublin, Irland"
+      "10",
+      "59",
+      "79"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie hieß das Wu-Tang-Clan-Album Martin Shkreli für 2 Millionen Dollar?",
+    "correct_answer": "Es war einmal in Shaolin",
+    "incorrect_answers": [
+      "Ein besseres Morgen",
+      "8 Diagramme",
+      "Die Saga geht weiter"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wer spielte die Kellnerin in der Spam -Skizze von \"Monty Python's Flying Circus\"?",
+    "correct_answer": "Terry Jones",
+    "incorrect_answers": [
+      "Eric im Leerlauf",
+      "Graham Chapman",
+      "John Cleese"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Technik",
+    "question": "Welche Supercar -Firma stammt aus Schweden?",
+    "correct_answer": "Koenigsegg",
+    "incorrect_answers": [
+      "Bugatti",
+      "Lamborghini",
+      "McLaren"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Was repräsentiert der gelbe Diamant auf dem NFPA 704 Fire Diamond?",
+    "correct_answer": "Reaktivität",
+    "incorrect_answers": [
+      "Gesundheit",
+      "Entflammbarkeit",
+      "Radioaktivität"
     ]
   },
   {
@@ -325,266 +349,254 @@
   },
   {
     "type": "multiple",
-    "level": 3,
+    "level": 5,
     "category": "Geographie",
-    "question": "Wie viele unabhängige Länder gibt es auf dem Kontinent Südamerikas?",
-    "correct_answer": "12",
+    "question": "Welche davon ist keine Provinz in China?",
+    "correct_answer": "Yangtze",
     "incorrect_answers": [
-      "8",
+      "Fujian",
+      "Sichuan",
+      "Guangdong"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Nachname der primären weiblichen Protagonisten von Final Fantasy VIII?",
+    "correct_answer": "Herzlich",
+    "incorrect_answers": [
+      "Loire",
+      "Almasy",
+      "Trepe"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Wann wurde das erste Säugetier erfolgreich geklont?",
+    "correct_answer": "1996",
+    "incorrect_answers": [
+      "2009",
+      "1999",
+      "1985"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie oft kämpfen Sie gegen die Inhaftierten in der Legende von Zelda: Skyward Sword?",
+    "correct_answer": "3",
+    "incorrect_answers": [
+      "2",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "In der Panik!Bei der Disco -Song \"Nothern Downpour\", welcher Lyrik folgt, kenne ich die Welt, die ein gebrochener Knochen ist.",
+    "correct_answer": "\"Also schmelzen Sie Ihre Kopfschmerzen, nennen Sie es zu Hause\" \"",
+    "incorrect_answers": [
+      "\"Singen Sie Ihr Lied, bis Sie zu Hause sind\".",
+      "& quot; lassen Sie sie wissen, dass sie auf eigene Faust sind.",
+      "\"Also starten Sie ein Feuer in ihrem kalten Stein\"."
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Politik",
+    "question": "Welches Land wurde zwischen 1973 und 1990 vom Diktator Augusto Pinochet regiert?",
+    "correct_answer": "Chile",
+    "incorrect_answers": [
+      "Äthiopien",
+      "Indonesien",
+      "Nicaragua"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Die HBO -Serie \"Game of Thrones & quot;basiert auf welcher Bücherreihe?",
+    "correct_answer": "Ein Lied von Eis und Feuer",
+    "incorrect_answers": [
+      "Das Rad der Zeit",
+      "Harry Potter",
+      "Das Notizbuch"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Planet, den der Doktor aus der Fernsehserie \"Doctor Who & quot;kommt von?",
+    "correct_answer": "Gallifrey",
+    "incorrect_answers": [
+      "Sontar",
+      "Skaro",
+      "Mondas"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welche dieser Buchserien stammt von James Patterson?",
+    "correct_answer": "Maximale Fahrt",
+    "incorrect_answers": [
+      "Harry Potter",
+      "Die Legende von Xanth",
+      "Die Bartimaeus -Trilogie"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Sport",
+    "question": "Welches Team gewann England im Weltcup -Finale von 1966?",
+    "correct_answer": "Westdeutschland",
+    "incorrect_answers": [
+      "die Sowjetunion",
+      "Portugal",
+      "Brasilien"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Welche der folgenden Aussagen ist kein Wort, mit dem ein Erdbeben beschrieben wird?",
+    "correct_answer": "Drop-Slide",
+    "incorrect_answers": [
+      "Vorhock",
+      "Streikschlitz",
+      "Temblor"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Geschichte",
+    "question": "Wann wurde Google gegründet?",
+    "correct_answer": "4. September 1998",
+    "incorrect_answers": [
+      "9. Oktober 1997",
+      "12. Dezember 1989",
+      "7. Februar 2000"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Geographie",
+    "question": "Die Hunua -Bereiche befinden sich in ...",
+    "correct_answer": "Neuseeland",
+    "incorrect_answers": [
+      "Nepal",
+      "China",
+      "Mexiko"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft",
+    "question": "Welcher griechische Mathematiker lief nackt durch die Straßen von Syrakus, während er \"Eureka\" rief;Nach dem Entdecken des Prinzips der Verschiebung?",
+    "correct_answer": "Archimedes",
+    "incorrect_answers": [
+      "Euklid",
+      "Homer",
+      "Eratosthenes"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In welchem ​​Jahr wurde Garrys Mod als eigenständiger Titel auf dem Dampfverteilungsdienst von Ventil veröffentlicht?",
+    "correct_answer": "2006",
+    "incorrect_answers": [
+      "2007",
+      "2004",
+      "2003"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Geschichte",
+    "question": "Was hat die Abkürzung?Im Jahr 1912 für die RMS -Titanic stehen?",
+    "correct_answer": "Royal Mail Ship",
+    "incorrect_answers": [
+      "Royal Majesty Service",
+      "Regelmäßiger maritimer Zeitplan",
+      "Regulierter Strudelsensor"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wie lautet in Digimon der japanische Name für die endgültige Evolutionsbühne?",
+    "correct_answer": "Ultimativ",
+    "incorrect_answers": [
+      "Mega",
+      "Erwachsene",
+      "Champion"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Tiere",
+    "question": "Hippocampus ist der lateinische Name für welche marine Kreatur?",
+    "correct_answer": "Seepferdchen",
+    "incorrect_answers": [
+      "Delphin",
+      "Wal",
+      "Oktopus"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Wie viele Planeten bilden unser Sonnensystem?",
+    "correct_answer": "8",
+    "incorrect_answers": [
+      "7",
       "9",
-      "10"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Grant Gustin spielt welchen Superhelden in der gleichnamigen CW -Show?",
-    "correct_answer": "Der Blitz",
-    "incorrect_answers": [
-      "Der Pfeil",
-      "Schwarzer Kanarienvogel",
-      "Draufgänger"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Was ist das blutigste Ereignis in der Geschichte der Vereinigten Staaten in Bezug auf Opfer?",
-    "correct_answer": "Schlacht von Antietam",
-    "incorrect_answers": [
-      "Pearl Harbor",
-      "11. September",
-      "D-Day"
+      "6"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Welche Episode aus der Amazing World of Gumball gewann 2016 bei den British Animation Awards den Childrens Choice Award?",
-    "correct_answer": "Die Hülle",
+    "question": "Welche dieser Bands stammen nicht aus Australien?",
+    "correct_answer": "Das nackte und berühmte",
     "incorrect_answers": [
-      "Die Grenze",
-      "Die Kinder",
-      "Die Griffe"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft",
-    "question": "Welches der folgenden Mobilfunkunternehmen hat in Asien nicht ihren Hauptsitz?",
-    "correct_answer": "Nokia",
-    "incorrect_answers": [
-      "LG -Elektronik",
-      "Samsung",
-      "HTC"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Was war der ursprüngliche Slogan von Mountain Dew?",
-    "correct_answer": "Yahoo!Mountain Dew ... es kitzelt Ihre Innereien!",
-    "incorrect_answers": [
-      "Gib mir einen Tau",
-      "Mach den Tau",
-      "Get &#039;dieses barfußgefühl &#039;trinken &#039;Bergtau"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft",
-    "question": "Der Begriff von A & quot; Set, der alle Sätze enthält, die sich nicht selbst enthalten;Wird eine paradoxe Idee welcher englischen Philosphäre zugeschrieben?",
-    "correct_answer": "Bertrand Russell",
-    "incorrect_answers": [
-      "Francis Bacon",
-      "John Locke",
-      "Alfred North Whitehead"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Welcher der Monster Cereals des General Mills Corporation wurde in den 1970er Jahren veröffentlicht?",
-    "correct_answer": "Frucht Brute",
-    "incorrect_answers": [
-      "Zählen Sie Chocula",
-      "Franken Berry",
-      "Boo-berry"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Geographie",
-    "question": "Welches Land war nicht Teil der Sowjetunion?",
-    "correct_answer": "Rumänien",
-    "incorrect_answers": [
-      "Turkmenistan",
-      "Weißrussland",
-      "Tadschikistan"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Die Band Muse hat in welchem ​​Jahr ihr erstes Album, Showbiz, veröffentlicht?",
-    "correct_answer": "1999",
-    "incorrect_answers": [
-      "1998",
-      "2000",
-      "2001"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Welche dieser Einrichtungen war auf der Titanic nicht vorhanden?",
-    "correct_answer": "Ohnmachtraum",
-    "incorrect_answers": [
-      "Türkisches Bad",
-      "Zwinger",
-      "Kürbisgericht"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Unternehmen hat Gabe Newell vor der Gründung Valve Corporation gearbeitet?",
-    "correct_answer": "Microsoft",
-    "incorrect_answers": [
-      "Apfel",
-      "Google",
-      "Yahoo"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Sport",
-    "question": "Auf welcher Brücke beginnt das jährliche Bootsrennen von Oxford und Cambridge?",
-    "correct_answer": "Putney",
-    "incorrect_answers": [
-      "Hammersmith",
-      "Vauxhall",
-      "Battersea"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Sport",
-    "question": "Wer hat 2017 die UEFA Champions League gewonnen?",
-    "correct_answer": "Real Madrid C.F.",
-    "incorrect_answers": [
-      "Atletico Madrid",
-      "Als Monaco FC",
-      "Juventus F.C."
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Technik",
-    "question": "Für welche Datenstruktur gilt Filo?",
-    "correct_answer": "Stapel",
-    "incorrect_answers": [
-      "Warteschlange",
-      "Haufen",
-      "Baum"
+      "Kopie schneiden",
+      "Reich der Sonne",
+      "Zahmpala"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "2015 veröffentlichte David Hasselhof eine Single namens ...",
-    "correct_answer": "Wahrer Überlebender",
+    "question": "Wer ist der Hauptprotagonist von \"Ace Combat Zero: The Belkan War\"?",
+    "correct_answer": "Chiffre",
     "incorrect_answers": [
-      "Wahrer Kämpfer",
-      "Echter Kung-Fury",
-      "Echter Krieger"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wie ist in Portal 2 CEO von Aperture Science, Cave Johnson, vermutlich gestorben?",
-    "correct_answer": "Mondfelsenvergiftung",
-    "incorrect_answers": [
-      "Versehentlich ein Portal an den Mond schicken",
-      "Rutschte in die Dusche",
-      "Asbestvergiftung"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "In den 1980er Jahren ermöglichte ein Dienst namens Gameline Benutzer, Spiele auf welche Konsole herunterzuladen?",
-    "correct_answer": "Atari 2600",
-    "incorrect_answers": [
-      "Sega Genesis",
-      "Nintendo Entertainment System",
-      "Colecovision"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Sport",
-    "question": "Welche der folgenden Grand Slam -Tennis -Turniere finden zuletzt statt?",
-    "correct_answer": "US Open",
-    "incorrect_answers": [
-      "Französisch offen",
-      "Wimbledon",
-      "Australian Open"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer ist in den Elder Scrolls V: Skyrim, wer ist der Narr in der dunklen Bruderschaft?",
-    "correct_answer": "Cicero",
-    "incorrect_answers": [
-      "Lucien Lachance",
-      "Archimedes",
-      "Astrid"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches Wahrzeichen von Toronto wurde auf der Cover Art of Canadian Rapper Drake's 2016 Album & Quot; Views & Quot;?",
-    "correct_answer": "CN -Turm",
-    "incorrect_answers": [
-      "Allan Gardens",
-      "Union Station",
-      "Prinz von Wales Theater"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Geschichte",
-    "question": "Der böhmische Revolte (1618-1620) begann, nachdem die Protestanten in Prag, was für ihre katholischen Regentien der Lords getan hat?",
-    "correct_answer": "Warf sie aus einem Fenster",
-    "incorrect_answers": [
-      "Beleidigte ihre Mütter",
-      "Sperrte sie in Aktienaden",
-      "Hängte sie."
+      "Mobius 1",
+      "Brand",
+      "Pixy"
     ]
   }
 ]
