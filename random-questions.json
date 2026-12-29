@@ -1,314 +1,314 @@
 [
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Was ist der älteste US -Staat?",
-    "correct_answer": "Delaware",
-    "incorrect_answers": [
-      "Rhode Island",
-      "Maine",
-      "Virginia"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "In Vanille Minecraft können Sie Rüstung aus allen machen, aber welche der folgenden?",
-    "correct_answer": "Emeralds",
-    "incorrect_answers": [
-      "Diamanten",
-      "Eisen",
-      "Leder"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft",
-    "question": "Welches Unternehmen hat die HoloLens entwickelt?",
-    "correct_answer": "Microsoft",
-    "incorrect_answers": [
-      "HTC",
-      "Oculus",
-      "Tobii"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Was war Sir Handels ursprünglicher Name in \"The Railway Series\" & quot;und es animiertes Gegenstück \"Thomas und Freunde?\"",
-    "correct_answer": "Falke",
-    "incorrect_answers": [
-      "Adler",
-      "Kyte",
-      "Schlucken"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer spricht Max Payne im Spiel 2001 \"Max Payne\"?",
-    "correct_answer": "James McCaffrey",
-    "incorrect_answers": [
-      "Sam Lake",
-      "Troy Baker",
-      "Hideo Kojima"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "Terry Gilliam war ein Animator, der mit welcher britischen Comedy -Gruppe arbeitete?",
-    "correct_answer": "Monty Python",
-    "incorrect_answers": [
-      "Die Goodies & LRM;",
-      "Die Liga der Herren & LRM;",
-      "Die Penny Dreadfuls"
-    ]
-  },
-  {
-    "type": "multiple",
     "level": 5,
-    "category": "Unterhaltung",
-    "question": "Was war der letzte Film von Marx Brothers mit Zeppo?",
-    "correct_answer": "Entensuppe",
-    "incorrect_answers": [
-      "Eine Nacht in der Oper",
-      "Ein Tag bei den Rennen",
-      "Affengeschäft"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches Lied in Drake &#039; S & quot; Ansichten & quot;Funktioniert zu Zukunft?",
-    "correct_answer": "Grammys",
-    "incorrect_answers": [
-      "Zu gut",
-      "Treu",
-      "Popstil"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wie heißt das Gerät, der unendliche Energie im Anime & quot; Dimension w & quot;?",
-    "correct_answer": "Spulen",
-    "incorrect_answers": [
-      "Kabel",
-      "Sammler",
-      "Tesla"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Bundesstaat Amerika wurde der frische Prinz von Bel-Air geboren und aufgewachsen?",
-    "correct_answer": "Pennsylvania",
-    "incorrect_answers": [
-      "Florida",
-      "Kalifornien",
-      "New Jersey"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "An welchem ​​Tag begann der Versuch des Versuchs, 1991 in der Sowjetunion begonnen zu haben?",
-    "correct_answer": "19. August",
-    "incorrect_answers": [
-      "21. August",
-      "26. Dezember",
-      "24. Dezember"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches davon war kein Mitglied der Fiendish Five im Spiel Sly Cooper und Thievius Raccoonus?",
-    "correct_answer": "Dimitri loustau",
-    "incorrect_answers": [
-      "MZ.Rubin",
-      "Muggshot",
-      "Clockwerk"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Mythologie",
-    "question": "Der griechische Gott Poseidon war der Gott von was?",
-    "correct_answer": "Das Meer",
-    "incorrect_answers": [
-      "Krieg",
-      "Sonne",
-      "Feuer"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welche der folgenden Kopierfähigkeiten wurde nur in \"Kirby & amp;Der erstaunliche Spiegel \"?",
-    "correct_answer": "Mini",
-    "incorrect_answers": [
-      "Magie",
-      "Zerschlagen",
-      "Rakete"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Wofür steht Laser?",
-    "correct_answer": "Lichtverstärkung durch stimulierte Strahlungsemission",
-    "incorrect_answers": [
-      "Lite analysiert von Stereo Ecorazer",
-      "Lichtverstärker durch Standby -Energie des Radios",
-      "Leben Antimaterie durch Stehen der Reichweite"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches System war \"touhou: sehr reaktionsschnell auf Gebete & quot;veröffentlicht auf?",
-    "correct_answer": "PC-98",
-    "incorrect_answers": [
-      "OSX 10.9.5",
-      "Fenster mich",
-      "Windows 98"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer war der Leadsänger und Frontmann der Rockband R.E.M?",
-    "correct_answer": "Michael Stipe",
-    "incorrect_answers": [
-      "Chris Martin",
-      "Thom Yorke",
-      "George Michael"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wie heißt die Stadt, in der Lily und James Potter begraben sind?",
-    "correct_answer": "Godric's MOOLL",
-    "incorrect_answers": [
-      "Hogsmeade",
-      "Ottery St. Catchpole",
-      "Kleiner Hangleton"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer ist der Sänger der Lumineer?",
-    "correct_answer": "Wesley Schultz",
-    "incorrect_answers": [
-      "Jeremiah Fraites",
-      "Jay van Dyke",
-      "Neyla Pekarek"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wo findet der ursprüngliche Freitag, den 13. Film, statt?",
-    "correct_answer": "Camp Crystal Lake",
-    "incorrect_answers": [
-      "Packanack",
-      "Higgins Haven",
-      "Camp Forest Green"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Was war ein weiterer vorgeschlagener Name, den Film von 1985, zurück in die Zukunft?",
-    "correct_answer": "Spaceman von Pluto",
-    "incorrect_answers": [
-      "Hill Valley -Zeitreisende",
-      "Die Zeitreisenden",
-      "Der glückliche Mann"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer war der Direktor von \"Scott Pilgrim gegen The World (2010)\"?",
-    "correct_answer": "Edgar Wright",
-    "incorrect_answers": [
-      "Phil Lord",
-      "Chris Miller",
-      "Seth Rogan"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Der ausgestopfte Tiger in Calvin und Hobbes ist nach welchem ​​Philosoph benannt?",
-    "correct_answer": "Thomas Hobbes",
-    "incorrect_answers": [
-      "David Hobbes",
-      "John Hobbes",
-      "Nathaniel Hobbes"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Allgemeinwissen",
-    "question": "Was ist das romanisierte chinesisches Wort für \"Flugzeug\"?",
-    "correct_answer": "Feiji",
-    "incorrect_answers": [
-      "Qiche",
-      "Zongxian",
-      "Huojian"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Wer ist der Schöpfer der Comic -Serie \"The Walking Dead\"?",
-    "correct_answer": "Robert Kirkman",
-    "incorrect_answers": [
-      "Stan Lee",
-      "Malcolm Wheeler-Nicholson",
-      "Robert Crumb"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
     "category": "Geographie",
-    "question": "Welcher der folgenden japanischen Inseln ist die größten?",
-    "correct_answer": "Honshu",
+    "question": "Welche davon ist keine Provinz in China?",
+    "correct_answer": "Yangtze",
     "incorrect_answers": [
-      "Hokkaido",
-      "Shikoku",
-      "Kyushu"
+      "Fujian",
+      "Sichuan",
+      "Guangdong"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie hieß das Wu-Tang-Clan-Album Martin Shkreli für 2 Millionen Dollar?",
+    "correct_answer": "Es war einmal in Shaolin",
+    "incorrect_answers": [
+      "Ein besseres Morgen",
+      "8 Diagramme",
+      "Die Saga geht weiter"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Was verkauft Bart seine Seele in der Simpsons -Episode &#039; Bart verkauft seine Seele &#039;?",
+    "correct_answer": "$ 5",
+    "incorrect_answers": [
+      "Eine Kopie von Bonestorm 2",
+      "$ 100",
+      "Ein riesiger Gobstopper"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Das Land von Gotland befindet sich in welchem ​​europäischen Land?",
+    "correct_answer": "Schweden",
+    "incorrect_answers": [
+      "Dänemark",
+      "Norwegen",
+      "Deutschland"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Im Spiel \"Persona 4\", wie heißt der kanonische Name des Protagonisten?",
+    "correct_answer": "Yu Narukami",
+    "incorrect_answers": [
+      "Chino Mashido",
+      "Tunki Sunada",
+      "Masaki Narinaka"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wer spricht den Charakter \"Reigen\"?Im englischen Dub of & quot; Mob Psycho 100 & quot;?",
+    "correct_answer": "Chris Niosi",
+    "incorrect_answers": [
+      "Max Mittelman",
+      "Kyle McCarley",
+      "Casey Mongillo"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Welcher italienische Automobilhersteller hat 2011 die Mehrheitsbetrieb des US -amerikanischen Automobilherstellers Chrysler erlangt?",
+    "correct_answer": "Fiat",
+    "incorrect_answers": [
+      "Maserati",
+      "Alfa Romeo",
+      "Ferrari"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Roboter im Science -Fiction -Film Classic von 1951 &#039; Der Tag, an dem die Erde still stand &#039;?",
+    "correct_answer": "Gort",
+    "incorrect_answers": [
+      "Robby",
+      "Koloss",
+      "Kasten"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Mythologie",
+    "question": "Mit welchem ​​Tier schlief Königin Pasiphae, bevor sie den Minotaurus in der griechischen Mythologie zur Welt brachte?",
+    "correct_answer": "Stier",
+    "incorrect_answers": [
+      "Schwein",
+      "Ochse",
+      "Pferd"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wann hat Tame Impala ihr zweites Album veröffentlicht?",
+    "correct_answer": "2012",
+    "incorrect_answers": [
+      "2015",
+      "2010",
+      "1967"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Sport",
+    "question": "Wer hat die National Championship 2015 College Football Playoff (CFP) gewonnen?",
+    "correct_answer": "Ohio State Buckeyes",
+    "incorrect_answers": [
+      "Alabama Crimson Tide",
+      "Clemson Tiger",
+      "Wisconsin Badgers"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher der von & quot; JoJo's bizarren Abenteuer & quot;Nachahmt die Ähnlichkeit einer Tomate nach?",
+    "correct_answer": "Perlenmarmelade",
+    "incorrect_answers": [
+      "Red Hot Chili Pepper",
+      "Creme Starter",
+      "Nusskönig rufen"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Apple-Mitbegründer Steve Jobs starb an Komplikationen für die Krebsform?",
+    "correct_answer": "Pankreas",
+    "incorrect_answers": [
+      "Knochen",
+      "Leber",
+      "Magen"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Was ist die chemische Formel für Ammoniak?",
+    "correct_answer": "NH3",
+    "incorrect_answers": [
+      "CO2",
+      "NO3",
+      "CH4"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In welchem ​​Jahr wurde das Kartenspiel Magie: The Gathering zum ersten Mal eingeführt?",
+    "correct_answer": "1993",
+    "incorrect_answers": [
+      "1987",
+      "1998",
+      "2003"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Geschichte",
+    "question": "Wann wurde Google gegründet?",
+    "correct_answer": "4. September 1998",
+    "incorrect_answers": [
+      "9. Oktober 1997",
+      "12. Dezember 1989",
+      "7. Februar 2000"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Tiere",
+    "question": "Ein fleischfressendes Tier frisst Fleisch, was frisst ein nukangelöses Tier?",
+    "correct_answer": "Nüsse",
+    "incorrect_answers": [
+      "Nichts",
+      "Obst",
+      "Algen"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Was ist das französische Wort für \"Hut\"?",
+    "correct_answer": "Chapeau",
+    "incorrect_answers": [
+      "Motorhaube",
+      "& Eacute; Charpe",
+      "Casque"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Moby, ein amerikanischer DJ, Sänger und Musiker, erzielte weltweit erfolgreich für die Veröffentlichung von welcher der folgenden Alben von 1999?",
+    "correct_answer": "Spielen",
+    "incorrect_answers": [
+      "Alles ist falsch",
+      "Moby",
+      "18"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Planet, den der Doktor aus der Fernsehserie \"Doctor Who & quot;kommt von?",
+    "correct_answer": "Gallifrey",
+    "incorrect_answers": [
+      "Sontar",
+      "Skaro",
+      "Mondas"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Wie viele Grad Fahrenheit sind 100 Grad Celsius?",
+    "correct_answer": "212",
+    "incorrect_answers": [
+      "326",
+      "100",
+      "451"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie heißt in der Nacht im Wald der Name von Mae Borowski Mutter?",
+    "correct_answer": "Süßigkeiten",
+    "incorrect_answers": [
+      "Jenny",
+      "Margaret",
+      "Kate"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Was ist \"Stenoma\"?",
+    "correct_answer": "Eine Gattung von Motten",
+    "incorrect_answers": [
+      "Ein Kampfstimulans aus dem Zweiten Weltkrieg",
+      "Eine Art Gewürz",
+      "Eine Hafenstadt in der Karibik"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft",
+    "question": "Welche der folgenden Computerkomponenten kann nur mit NAND -Toren erstellt werden?",
+    "correct_answer": "Alu",
+    "incorrect_answers": [
+      "CPU",
+      "RAM",
+      "Registrieren"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welchen Namen gab Tom Hanks seinem Volleyball -Begleiter im Film \"Cast Away\"?",
+    "correct_answer": "Wilson",
+    "incorrect_answers": [
+      "Freitag",
+      "Jones",
+      "Billy"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Welche der folgenden Spiele in der Legend of Zelda -Franchise wurde vor Nordamerika in Japan veröffentlicht?",
+    "correct_answer": "Die Legende von Zelda: die Minish Cap",
+    "incorrect_answers": [
+      "Die Legende von Zelda: Twilight Prinzessin",
+      "Die Legende von Zelda: Spirit Tracks",
+      "Die Legende von Zelda: vier Schwerter"
     ]
   },
   {
@@ -325,278 +325,278 @@
   },
   {
     "type": "multiple",
-    "level": 3,
-    "category": "Technik",
-    "question": "Welche Supercar -Firma stammt aus Schweden?",
-    "correct_answer": "Koenigsegg",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wer spielte die Kellnerin in der Spam -Skizze von \"Monty Python's Flying Circus\"?",
+    "correct_answer": "Terry Jones",
     "incorrect_answers": [
-      "Bugatti",
-      "Lamborghini",
-      "McLaren"
+      "Eric im Leerlauf",
+      "Graham Chapman",
+      "John Cleese"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Welche dieser Charaktere erschien in Marvel vs Capcom: Infinite?",
+    "correct_answer": "Firebrand",
+    "incorrect_answers": [
+      "Vielfraß",
+      "Dr. Doom",
+      "Jill Valentine"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Fahrzeuge",
+    "question": "Welches der folgenden Länder hat den zivilen Einsatz von Dash -Cams in Autos offiziell verboten?",
+    "correct_answer": "Österreich",
+    "incorrect_answers": [
+      "Vereinigte Staaten",
+      "Tschechien",
+      "Südkorea"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Welches Lied, das ursprünglich von The Bee Gees im Jahr 1978 aufgeführt wurde, hatte 20 Jahre später eine Coverversion von Schritten?",
+    "correct_answer": "Tragödie",
+    "incorrect_answers": [
+      "Nachtfieber",
+      "Bleiben Sie &#039;Lebendig",
+      "Du solltest tanzen"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "In & quot; zu Love-RU: Dunkelheit \", welcher der Mädchen versuchen, einen Harem für Rito Yuuki zu machen?",
-    "correct_answer": "Momo Deviluke",
+    "question": "Aus der Meme -Kultur, in welchem ​​Mario -Spiel \"Weegee\" eingeleitet wurde \"?",
+    "correct_answer": "Mario fehlt!MS-DOS-Version",
     "incorrect_answers": [
-      "Yami (goldene Dunkelheit)",
-      "Haruna Sairenji",
-      "Mea Kurosaki"
+      "Mario fehlt!SNES -Version",
+      "Mario fehlt!NES -Version",
+      "Mario fehlt!MSX -Version"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
+    "category": "Unterhaltung",
+    "question": "In der Fallout -Serie ist bei welchem ​​Date der Große Krieg passiert?",
+    "correct_answer": "23. Oktober 2077",
+    "incorrect_answers": [
+      "15. Mai 2058",
+      "14. Dezember 2069",
+      "5. November 2076"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welche der folgenden Aussagen befand sich nicht im Cartoon &#039; verrückte Rennen &#039;?",
+    "correct_answer": "Der Drachenwagen",
+    "incorrect_answers": [
+      "Das Bouldermobile",
+      "Der Crimson Haybailer",
+      "Die kompakte Pussycat"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft",
+    "question": "Welcher dieser Namen war ein tatsächlicher Codename für ein storniertes Microsoft -Projekt?",
+    "correct_answer": "Neptun",
+    "incorrect_answers": [
+      "Enceladus",
+      "Pollux",
+      "Saturn"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Warum hatte Misty in Pok & eacute; Mon Chronicles Angst vor Gyarados?",
+    "correct_answer": "Sie krabbelte in den Mund als Baby.",
+    "incorrect_answers": [
+      "Sie fand es beängstigend.",
+      "Sie war schwer verletzt.",
+      "Es ist ein Teilfehler."
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Spieleentwickler, der \"Call of Duty: Zombies\" erstellt hat \"?",
+    "correct_answer": "Treyarch",
+    "incorrect_answers": [
+      "Vorschlaghammer -Spiele",
+      "Infinity Ward",
+      "Frecher Hund"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
     "category": "Geschichte",
-    "question": "Was war die letzte Kolonie, die in Großbritannien das Ende des British Empire markierte?",
-    "correct_answer": "Hongkong",
+    "question": "Welche amerikanische Zivilisation ist die Quelle der Überzeugung, dass die Welt am 21. Dezember 2012 enden oder drastisch verändern würde?",
+    "correct_answer": "Die Mayas",
     "incorrect_answers": [
-      "Indien",
-      "Australien",
-      "Irland"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wer ist ein Pionier von \"minimaler Musik\"?in den 1960er Jahren?",
-    "correct_answer": "Steve Reich",
-    "incorrect_answers": [
-      "Wolfgang Amadeus Mozart",
-      "Brian Eno",
-      "Sigur r & oacute; s"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Was war das Ziel des fehlenden Fluges MH370?",
-    "correct_answer": "Peking",
-    "incorrect_answers": [
-      "Kuala Lumpur",
-      "Singapur",
-      "Tokio"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Die \"Psycho\";Serie von Videos auf YouTube wurde durch welche der folgenden erstellt?",
-    "correct_answer": "Ridgid Studios",
-    "incorrect_answers": [
-      "Dan Bell",
-      "Billy Familia",
-      "Vegangainz"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Welches dieser Spiele wurde von Markus Persson nicht entwickelt?",
-    "correct_answer": "Zwergfestung",
-    "incorrect_answers": [
-      "Minecraft",
-      "Wurm online",
-      "0x10c"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Auf dem Cover von &#039; Abbey Road und#039;Welcher der Beatles trägt keine Schuhe?",
-    "correct_answer": "Paul McCartney",
-    "incorrect_answers": [
-      "Ringo Starr",
-      "John Lennon",
-      "George Harrison"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Welche dieser Früchte ist botanisch gesehen keine Beere?",
-    "correct_answer": "Erdbeere",
-    "incorrect_answers": [
-      "Blaubeere",
-      "Banane",
-      "Concord Traube"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "Was ist der richtige Weg, um die Hauptstadt Ungarns zu buchstabieren?",
-    "correct_answer": "Budapest",
-    "incorrect_answers": [
-      "Budapest",
-      "Budapest",
-      "Budapest"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft",
-    "question": "Wie hieß die Sicherheitsanfälligkeit in Bash im Jahr 2014?",
-    "correct_answer": "Shellshock",
-    "incorrect_answers": [
-      "Heartbleed",
-      "Bashbug",
-      "StageFright"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Sport",
-    "question": "Wie viele Fußballspieler sollten gleichzeitig auf dem Feld sein?",
-    "correct_answer": "22",
-    "incorrect_answers": [
-      "20",
-      "24",
-      "26"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Die Fields -Medaille, eine der gefragtesten Auszeichnungen in der Mathematik, wird alle Jahre verliehen?",
-    "correct_answer": "4",
-    "incorrect_answers": [
-      "3",
-      "5",
-      "6"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Was ist die atomare Kohlenstoffmasse?",
-    "correct_answer": "12",
-    "incorrect_answers": [
-      "14",
-      "16",
-      "10"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Wer ist der Hauptcharakter in einem Stück?",
-    "correct_answer": "Ruffy",
-    "incorrect_answers": [
-      "Shanks",
-      "Zoro",
-      "Raucher"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "Was geht ein Funambulist?",
-    "correct_answer": "Ein enges Seil",
-    "incorrect_answers": [
-      "Glasscherben",
-      "Bälle",
-      "Der Mond"
+      "Die Inkas",
+      "Die Azteken",
+      "Die Navajos"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Wissenschaft",
-    "question": "Wie viele Bits bilden den wichtigen Teil einer einzelnen Präzisions -Schwimmpunktzahl?",
-    "correct_answer": "23",
+    "question": "Welcher griechische Mathematiker lief nackt durch die Straßen von Syrakus, während er \"Eureka\" rief;Nach dem Entdecken des Prinzips der Verschiebung?",
+    "correct_answer": "Archimedes",
     "incorrect_answers": [
-      "8",
-      "53",
-      "15"
+      "Euklid",
+      "Homer",
+      "Eratosthenes"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welcher Pop -Sänger wurde von Sega gebracht, um die Musik für \"Sonic the Hedgehog 3\" zu produzieren.",
-    "correct_answer": "Michael Jackson",
+    "category": "Tiere",
+    "question": "Wie heißt die Familie, dass die Hauskatze Mitglied ist?",
+    "correct_answer": "Felidae",
     "incorrect_answers": [
-      "Prinz",
-      "George Michael",
-      "Vanilleeis"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches Genre von EDM sind der niederländische DJ, Musiker und Remixer Armin Van Buuren am bekanntesten?",
-    "correct_answer": "Trance",
-    "incorrect_answers": [
-      "Haus",
-      "Trommel und Bass",
-      "Dubstep"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welches Wahrzeichen von Toronto wurde auf der Cover Art of Canadian Rapper Drake's 2016 Album & Quot; Views & Quot;?",
-    "correct_answer": "CN -Turm",
-    "incorrect_answers": [
-      "Allan Gardens",
-      "Union Station",
-      "Prinz von Wales Theater"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geographie",
-    "question": "Montreal ist in welcher kanadischen Provinz?",
-    "correct_answer": "Quebec",
-    "incorrect_answers": [
-      "Ontario",
-      "Neuschottland",
-      "Alberta"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Technik",
-    "question": "Welche Firma hat die \"Betamax\" entworfen.Video -Kassetten -Format?",
-    "correct_answer": "Sony",
-    "incorrect_answers": [
-      "Panasonic",
-      "Lg",
-      "Fujitsu"
+      "Felinae",
+      "Felis",
+      "Katze"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Wissenschaft & amp;Natur",
-    "question": "Was ist \"Stenoma\"?",
-    "correct_answer": "Eine Gattung von Motten",
+    "question": "Welche der folgenden Aussagen gilt als klassische Konditionierung?",
+    "correct_answer": "Pavlovs Hundeversuche",
     "incorrect_answers": [
-      "Ein Kampfstimulans aus dem Zweiten Weltkrieg",
-      "Eine Art Gewürz",
-      "Eine Hafenstadt in der Karibik"
+      "Skinner Box Experiment",
+      "Schr & OUML; Dinger -Katzenexperiment",
+      "Harlow & rsquos Affenexperimente"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In der Show & quot; futurama & quot;Wie heißt der vollständige Name des Fry?",
+    "correct_answer": "Philip J. Fry",
+    "incorrect_answers": [
+      "Fry J. Philip",
+      "Fry Rodr & iacute; Guez",
+      "Philip braten"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft",
+    "question": "In der Server -Hosting -Branche steht IaaS für ...",
+    "correct_answer": "Infrastruktur als Service",
+    "incorrect_answers": [
+      "Internet als Service",
+      "Internet und ein Server",
+      "Infrastruktur als Server"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Welches der folgenden Raumfahrzeuge hat den Mond nie berührt?",
+    "correct_answer": "Mariner 4",
+    "incorrect_answers": [
+      "Apollo 11",
+      "Luna 2",
+      "Smart-1"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Wie heißt das Jenseits von Klingon?",
+    "correct_answer": "Sto-vo-kor",
+    "incorrect_answers": [
+      "Valhalla",
+      "Karon &#039; Gahk",
+      "New Jersey"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Was war der Spitzname, der den Hughes H-4 Hercules, einem schweren Transportboot, das 1947 Flug erreichte, gegeben wurde?",
+    "correct_answer": "Fichte Gans",
+    "incorrect_answers": [
+      "Noahs Arche",
+      "Dicker Mann",
+      "Trojanisches Pferd"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Allgemeinwissen",
+    "question": "Wer ist auf der US -amerikanischen US -Dollar -Rechnung abgebildet?",
+    "correct_answer": "Benjamin Franklin",
+    "incorrect_answers": [
+      "George Washington",
+      "Abraham Lincoln",
+      "Thomas Jefferson"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "In der NBC Show Community, deren Catch-Phrase \"Pop!Pop! & Quot;?",
+    "correct_answer": "Größe",
+    "incorrect_answers": [
+      "Stern brennt",
+      "Leonard",
+      "Senor Chang"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welches Messinginstrument hat die niedrigste Tonhöhe in einem Orchester?",
+    "correct_answer": "Tuba",
+    "incorrect_answers": [
+      "Trompete",
+      "Saxophon",
+      "Posaune"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Das Wort & quot; Science & quot;stammt aus dem Wort & quot; Scire & quot;Das heißt was?",
+    "correct_answer": "Zu wissen",
+    "incorrect_answers": [
+      "Zu messen",
+      "Leben",
+      "Zählen"
     ]
   }
 ]
