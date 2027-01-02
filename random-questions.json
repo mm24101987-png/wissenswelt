@@ -1,186 +1,6 @@
 [
   {
     "type": "multiple",
-    "level": 5,
-    "category": "Technik",
-    "question": "Auf welchem ​​Port wird HTTP ausgeführt?",
-    "correct_answer": "80",
-    "incorrect_answers": [
-      "53",
-      "443",
-      "23"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Geschichte",
-    "question": "Wie erhielten die alten Handelsrouten, die den Osten und Westen Eurasiens verbanden, üblicherweise?",
-    "correct_answer": "Seidenstraße",
-    "incorrect_answers": [
-      "Spice Road",
-      "Clay Road",
-      "Salzstraße"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Politik",
-    "question": "Wie viele Menschen sind im US -Repräsentantenhaus?",
-    "correct_answer": "435",
-    "incorrect_answers": [
-      "260",
-      "415",
-      "50"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "In welchem ​​Jahr war Metal Gear Solid & quot;In Nordamerika veröffentlicht?",
-    "correct_answer": "1998",
-    "incorrect_answers": [
-      "1987",
-      "2001",
-      "2004"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Geschichte",
-    "question": "Was war William Frederick Cody besser bekannt?",
-    "correct_answer": "Buffalo Bill",
-    "incorrect_answers": [
-      "Billy das Kind",
-      "Wild Bill Hickok",
-      "Pawnee Bill"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welches von 2 Ventilspielen befindet sich im selben Universum?",
-    "correct_answer": "Halbwertszeit und Portal",
-    "incorrect_answers": [
-      "Portal und 4 tot zurückgelassen",
-      "Halbwertszeit und 4 tot zurückgelassen",
-      "Halbwertszeit und Gegenschlag"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Auf welcher Mission hat sich der Space Shuttle Columbia beim Wiedereintritt getrennt?",
-    "correct_answer": "STS-107",
-    "incorrect_answers": [
-      "STS-51-l",
-      "STS-61-C",
-      "STS-109"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Wie alt war Lyndon B. Johnson, als er die Rolle des Präsidenten der Vereinigten Staaten übernahm?",
-    "correct_answer": "55",
-    "incorrect_answers": [
-      "50",
-      "60",
-      "54"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Allgemeinwissen",
-    "question": "Welcher italienische Automobilhersteller hat 2011 die Mehrheitsbetrieb des US -amerikanischen Automobilherstellers Chrysler erlangt?",
-    "correct_answer": "Fiat",
-    "incorrect_answers": [
-      "Maserati",
-      "Alfa Romeo",
-      "Ferrari"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "In der Fallout -Serie ist bei welchem ​​Date der Große Krieg passiert?",
-    "correct_answer": "23. Oktober 2077",
-    "incorrect_answers": [
-      "15. Mai 2058",
-      "14. Dezember 2069",
-      "5. November 2076"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Wissenschaft & amp;Natur",
-    "question": "Welche der folgenden Aussagen ist kein echtes Element?",
-    "correct_answer": "Vitrainium",
-    "incorrect_answers": [
-      "Praseodym",
-      "Hsium",
-      "Lutetium"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welches Nirvana -Album hatte ein nacktes Baby auf dem Cover?",
-    "correct_answer": "Egal",
-    "incorrect_answers": [
-      "Bleichen",
-      "In der Gebärmutter",
-      "Incesticid"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Geschichte",
-    "question": "Welches Datum war der erste Flug des P-40 Warhawk?",
-    "correct_answer": "14. Oktober 1938",
-    "incorrect_answers": [
-      "21. August 1939",
-      "12. Januar 1940",
-      "1. Juni 1939"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "In & quot; Sonic the Hedgehog 2 & quot;Was geben Sie für die Sega Genesis im Sound -Testbildschirm auf die Auswahl der geheimen Ebene ein?",
-    "correct_answer": "Der Geburtstag des Lead -Programmierers.",
-    "incorrect_answers": [
-      "Das erste Veröffentlichungsdatum von \"Sonic the Hedgehog\" & quot;",
-      "Das Date Sonic Team wurde gegründet",
-      "Das erste Veröffentlichungsdatum von \"Sonic the Hedgehog 2 & quot;"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "\"Strangereal\" & quot;Ist eine fiktive Erde-ähnliche Welt für welche Spielserie?",
-    "correct_answer": "Ace -Kampf",
-    "incorrect_answers": [
-      "Jet Set Radio",
-      "Deus ex",
-      "Purpurer Himmel"
-    ]
-  },
-  {
-    "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
     "question": "Welche 80er -Jahre -Band wird vom Sänger/Gitarristen Robert Smith vorgestellt?",
@@ -194,49 +14,61 @@
   {
     "type": "multiple",
     "level": 1,
-    "category": "Wissenschaft",
-    "question": "Was ist die Quadratwurzel von 49?",
-    "correct_answer": "7",
+    "category": "Unterhaltung",
+    "question": "Welche Zutat wird nicht verwendet, um einen Kuchen in Minecraft zu erstellen?",
+    "correct_answer": "Brot",
     "incorrect_answers": [
-      "4",
-      "12",
-      "9"
+      "Weizen",
+      "Milch",
+      "Ei"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Welches Lied in Drake &#039; S & quot; Ansichten & quot;Funktioniert zu Zukunft?",
-    "correct_answer": "Grammys",
+    "question": "In der Kingdom Heart -Serie, die die englische Stimme für den Master -Ärak anbietet?",
+    "correct_answer": "Mark Hamill",
     "incorrect_answers": [
-      "Zu gut",
-      "Treu",
-      "Popstil"
+      "Jason Dohring",
+      "Jesse McCartney",
+      "Haley Joel Osment"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher Comedy -Kult -Kult von 90 ist Cameos -Auftritte von Fleischlaib, Alice Cooper und Chris Farley?",
+    "correct_answer": "Waynes Welt",
+    "incorrect_answers": [
+      "Bill & amp;Teds ausgezeichnetes Abenteuer",
+      "Dumm und dümmer",
+      "Austin Powers: Internationaler Mann des Geheimnisses"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welcher der folgenden Filme wurde von Quentin Tarantino nicht inszeniert?",
+    "correct_answer": "Aus der Abenddämmerung bis zum Morgengrauen",
+    "incorrect_answers": [
+      "Jackie Brown",
+      "Pulp Fiction",
+      "Reservoirhunde"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
-    "category": "Geschichte",
-    "question": "Im Zweiten Weltkrieg ließen die Vereinigten Staaten 1945 Atombomben auf die beiden japanischen Städte Hiroshima und in welcher anderen Stadt fallen?",
-    "correct_answer": "Nagasaki",
-    "incorrect_answers": [
-      "Kawasaki",
-      "Tokio",
-      "Kagoshima"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
     "category": "Unterhaltung",
-    "question": "Wie heißt das Haustier des Königin im Leben?",
-    "correct_answer": "Aphie",
+    "question": "Wie heißt der Planet, den der Doktor aus der Fernsehserie \"Doctor Who & quot;kommt von?",
+    "correct_answer": "Gallifrey",
     "incorrect_answers": [
-      "Flik",
-      "Trichter",
-      "Punkt"
+      "Sontar",
+      "Skaro",
+      "Mondas"
     ]
   },
   {
@@ -253,338 +85,518 @@
   },
   {
     "type": "multiple",
-    "level": 1,
+    "level": 5,
     "category": "Wissenschaft & amp;Natur",
-    "question": "Wofür steht Laser?",
-    "correct_answer": "Lichtverstärkung durch stimulierte Strahlungsemission",
+    "question": "In der Physik sind die Energieerhaltung und die Erhaltung des Impulses beide Folgen von welcher der folgenden?",
+    "correct_answer": "NOETHER \"STEOREM",
     "incorrect_answers": [
-      "Lite analysiert von Stereo Ecorazer",
-      "Lichtverstärker durch Standby -Energie des Radios",
-      "Leben Antimaterie durch Stehen der Reichweite"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "Welche Süßigkeiten wird vom Mars nicht gemacht?",
-    "correct_answer": "Mandelfreude",
-    "incorrect_answers": [
-      "M & amp; m &#039; s",
-      "Twix",
-      "Snickers"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Im Spiel \"Fire Emblem: Shadow Dragon\", Wie heißt der Name des zentralen Protagonisten?",
-    "correct_answer": "Marth",
-    "incorrect_answers": [
-      "Roy",
-      "Eliwood",
-      "Robin"
+      "Glockensatz",
+      "Wick &#039; s Theorem",
+      "Carnots Theorem"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Geschichte",
-    "question": "Welche der folgenden Aussagen wird nicht als semitische Sprache eingestuft?",
-    "correct_answer": "Sumerianer",
+    "question": "Welche dieser Gründerväter der Vereinigten Staaten von Amerika wurde später Präsident?",
+    "correct_answer": "James Monroe",
     "incorrect_answers": [
-      "maltesisch",
-      "Akkadian",
-      "Mandaik"
+      "Alexander Hamilton",
+      "Samuel Adams",
+      "Roger Sherman"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
     "category": "Unterhaltung",
-    "question": "In der Show & quot; Dragonball z & quot;, wie heißt der mächtigste Angriff von Zellen?",
-    "correct_answer": "Solar Kamehameha",
+    "question": "Welche der folgenden Klangkräfte stammte im Spiel nicht aus einem früheren Spiel?",
+    "correct_answer": "Unendlich",
     "incorrect_answers": [
-      "Super Kamehameha",
-      "Cell Kamehameha",
-      "Android Kamehameha"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Butters Stotch, Pip Pirrup und Wendy Testaburger sind alle Charaktere in welcher langjährigen animierten TV -Serie?",
-    "correct_answer": "South Park",
-    "incorrect_answers": [
-      "Die Simpsons",
-      "Familienanlagen",
-      "Bobs Burger"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wie heißt der Alligator, wo mein Wasser ist?",
-    "correct_answer": "Sumpfig",
-    "incorrect_answers": [
-      "Verschroben",
-      "Crocky",
-      "Gerechtigkeit"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Allgemeinwissen",
-    "question": "Welches alkoholische Getränk besteht aus Melasse?",
-    "correct_answer": "Rum",
-    "incorrect_answers": [
-      "Gin",
-      "Wodka",
-      "Whiskey"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Wie heißt Genos richtiger Name?",
-    "correct_answer": "♡♪ !?",
-    "incorrect_answers": [
-      "Geno",
-      "Exor",
-      "Schmiede"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Der \"Tag der Niederlage\" \"Serie von Spielen findet in welchem ​​Krieg statt?",
-    "correct_answer": "Zweiten Weltkrieg",
-    "incorrect_answers": [
-      "Erster Weltkrieg",
-      "Vietnamkrieg",
-      "Irakkrieg"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Dieser Film enthält das Zitat, \"Houston, wir haben ein Problem.\"",
-    "correct_answer": "Apollo 13",
-    "incorrect_answers": [
-      "Das richtige Zeug",
-      "Steinbock",
-      "Marooned"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "Welches dieser Charaktere stammt aus \"Legendz: Tale of the Dragon Kings\"?",
-    "correct_answer": "Schiron",
-    "incorrect_answers": [
-      "Jack",
-      "Axia",
-      "Trommel"
+      "Metal Sonic",
+      "Zavoc",
+      "Chaos"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Welches dieser Spiele kam zuerst heraus?",
-    "correct_answer": "Terrarie",
+    "question": "Welche der folgenden Aussagen wurde von Bethesda nicht entwickelt?",
+    "correct_answer": "Fallout: New Vegas",
     "incorrect_answers": [
-      "Minecraft",
-      "Starbund",
-      "Faktorio"
+      "Fallout 3",
+      "Der Elder Scrolls V: Skyrim",
+      "Fallout 4"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Geographie",
+    "question": "Wie viele Zeitzonen hat China?",
+    "correct_answer": "1",
+    "incorrect_answers": [
+      "3",
+      "4",
+      "2"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Geographie",
+    "question": "Wie hoch waren in der Global Peace Index -Umfrage 2016 von 163 Ländern die Vereinigten Staaten von Amerika eingestuft?",
+    "correct_answer": "103",
+    "incorrect_answers": [
+      "10",
+      "59",
+      "79"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welchen Namen hat \"Mario\", von \"Super Mario Brothers\", ursprünglich?",
+    "correct_answer": "Ossan",
+    "incorrect_answers": [
+      "Jumpman",
+      "Mr. Video",
+      "Mario"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
     "category": "Unterhaltung",
-    "question": "In welchem ​​Kingdom Hearts -Spiel endet die Besetzung von \"Die Welt\", endet mit Ihnen \"?",
-    "correct_answer": "Traumentwurfentfernung",
+    "question": "Wie heißt die Stadt, in der Lily und James Potter begraben sind?",
+    "correct_answer": "Godric's MOOLL",
     "incorrect_answers": [
-      "Geburt durch Schlaf",
-      "365/2 Tage",
-      "Re: Kette von Erinnerungen"
+      "Hogsmeade",
+      "Ottery St. Catchpole",
+      "Kleiner Hangleton"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Zu Beginn des Spiels \"Sonic Adventure\", welches Color Chaos Emerald hat Tails besitzt?",
+    "correct_answer": "Lila",
+    "incorrect_answers": [
+      "Rot",
+      "Grün",
+      "Blau"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Wie viele Planeten befinden sich in unserem Sonnensystem?",
+    "correct_answer": "Acht",
+    "incorrect_answers": [
+      "Neun",
+      "Sieben",
+      "Zehn"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wer sprach Metalbeard in \"The Lego Movie\"?",
+    "correct_answer": "Nick Offerman",
+    "incorrect_answers": [
+      "Liam Neeson",
+      "Morgan Freeman",
+      "Will Arnett"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In der \"Call of Duty: Zombies\" & quot;Map & quot; Origins & quot; wie viele nummerierte Power -Generatoren gibt es?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "8",
+      "5",
+      "3"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Was ist der Vorteil, der in der \"Call of Duty\" eingeführt wurde: Zombies & quot;Karte, \"Mob der Toten\"?",
+    "correct_answer": "Elektrische Kirsche",
+    "incorrect_answers": [
+      "Schnelle Wiederbelebung",
+      "Geierhilfe",
+      "Grabstein"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Allgemeinwissen",
+    "question": "Welcher Name repräsentiert den Brief \"m & quot;im NATO -phonetischen Alphabet?",
+    "correct_answer": "Mikrofon",
+    "incorrect_answers": [
+      "Matthew",
+      "Markieren",
+      "Max"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Unterhaltung",
+    "question": "Pamina und Papageno sind Charaktere in welcher Mozart -Oper?",
+    "correct_answer": "Die Zauberflöte",
+    "incorrect_answers": [
+      "Die Ehe von Figaro",
+      "Der Impresario",
+      "Die Gans von Kairo"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wer ist Batman?",
+    "correct_answer": "Bruce Wayne",
+    "incorrect_answers": [
+      "Clark Kent",
+      "Barry Allen",
+      "Tony Stark"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welche Zutat wird nicht verwendet, um einen Kuchen in Minecraft zu erstellen?",
+    "correct_answer": "Brot",
+    "incorrect_answers": [
+      "Weizen",
+      "Milch",
+      "Ei"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Prominente",
-    "question": "Wann wurde Elvis Presley geboren?",
-    "correct_answer": "8. Januar 1935",
+    "question": "Wie alt war Muhammad Ali, als er starb?",
+    "correct_answer": "74",
     "incorrect_answers": [
-      "13. Dezember 1931",
-      "18. Juli 1940",
-      "17. April 1938"
+      "61",
+      "Er lebt noch",
+      "56"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Welcher Pop -Sänger wurde von Sega gebracht, um die Musik für \"Sonic the Hedgehog 3\" zu produzieren.",
-    "correct_answer": "Michael Jackson",
+    "question": "Welcher der folgenden Schauspieler spielt keine Rolle im Film \"Die üblichen Verdächtigen?\"",
+    "correct_answer": "Steve Buscemi",
     "incorrect_answers": [
-      "Prinz",
-      "George Michael",
-      "Vanilleeis"
+      "Kevin Spacey",
+      "Benicio del Toro",
+      "Gabriel Byrne"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wer schrieb und inszenierte den Animationsfilm \"temperierte weg\"(2001)?",
-    "correct_answer": "Hayao Miyazaki",
+    "question": "Welches Land ist im Ace Combat 5: The Unsung War?",
+    "correct_answer": "Osea",
     "incorrect_answers": [
-      "Isao Takahata",
-      "Mamoru Hosoda",
-      "Hidetaka Miyazaki"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 3,
-    "category": "Unterhaltung",
-    "question": "Welcher russische Autor hat den epischen Roman Krieg und Frieden geschrieben?",
-    "correct_answer": "Leo Tolstoy",
-    "incorrect_answers": [
-      "Fyodor Dostoyevsky",
-      "Alexander Pushkin",
-      "Vladimir Nabokov"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 5,
-    "category": "Unterhaltung",
-    "question": "In der Magie: Das Versammlungsuniversum, die Antiquitäten, die Eiszeit und die Expansionen der Allianzen finden auf welchem ​​Kontinent statt?",
-    "correct_answer": "Terisia",
-    "incorrect_answers": [
-      "Luftfahrt",
-      "Shiv",
-      "Jamuraa"
+      "Aurelia",
+      "Australien",
+      "Japan"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Allgemeinwissen",
-    "question": "Was war das Ziel des fehlenden Fluges MH370?",
-    "correct_answer": "Peking",
+    "question": "Was war der ursprüngliche Slogan von Mountain Dew?",
+    "correct_answer": "Yahoo!Mountain Dew ... es kitzelt Ihre Innereien!",
     "incorrect_answers": [
-      "Kuala Lumpur",
-      "Singapur",
-      "Tokio"
-    ]
-  },
-  {
-    "type": "multiple",
-    "level": 1,
-    "category": "Unterhaltung",
-    "question": "Welche der folgenden Spiele ist keine Nintendo -Spielekonsole?",
-    "correct_answer": "Dreamcast",
-    "incorrect_answers": [
-      "Snes",
-      "Wii",
-      "Schalten"
+      "Gib mir einen Tau",
+      "Mach den Tau",
+      "Get &#039;dieses barfußgefühl &#039;trinken &#039;Bergtau"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Wie viele Jahreszeiten hat die TV -Show \"Donkey Kong Country\" angegeben?zuletzt?",
-    "correct_answer": "2",
+    "question": "Wer ist der Sänger der Lumineer?",
+    "correct_answer": "Wesley Schultz",
     "incorrect_answers": [
-      "1",
-      "4",
-      "5"
+      "Jeremiah Fraites",
+      "Jay van Dyke",
+      "Neyla Pekarek"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Welche der folgenden Aussagen ist kein Zitat aus dem Film Casablanca von 1942?",
+    "correct_answer": "\"Ehrlich gesagt, mein Lieber, ich spiele nicht einen verdammten.\"",
+    "incorrect_answers": [
+      "& quot;bei dir, kid. & quot;",
+      "& ldquo; von allen Gin -Gelenken in allen Städten in der ganzen Welt geht sie in meine & Hellip; & rdquo;",
+      "\"Runden Sie die üblichen Verdächtigen zusammen.\""
     ]
   },
   {
     "type": "multiple",
     "level": 1,
-    "category": "Sport",
-    "question": "In welchem ​​Jahr haben die New Orleans Saints den Super Bowl gewonnen?",
-    "correct_answer": "2010",
+    "category": "Unterhaltung",
+    "question": "Wann war das Spiel &#039; Portal 2 &#039;freigegeben?",
+    "correct_answer": "2011",
     "incorrect_answers": [
-      "2008",
+      "2014",
       "2009",
-      "2011"
+      "2007"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie heißt der Roboter im Science -Fiction -Film Classic von 1951 &#039; Der Tag, an dem die Erde still stand &#039;?",
+    "correct_answer": "Gort",
+    "incorrect_answers": [
+      "Robby",
+      "Koloss",
+      "Kasten"
     ]
   },
   {
     "type": "multiple",
     "level": 1,
-    "category": "Sport",
-    "question": "Welches Team hat die englische Premier League 2015-16 gewonnen?",
-    "correct_answer": "Leicester City",
+    "category": "Allgemeinwissen",
+    "question": "Welches Wort repräsentiert den Buchstaben &#039; t &#039;im NATO -phonetischen Alphabet?",
+    "correct_answer": "Tango",
     "incorrect_answers": [
-      "Liverpool",
-      "Chelsea",
-      "Manchester United"
+      "Ziel",
+      "Taxi",
+      "Truthahn"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wann hat die letzte Folge von & quot; futurama & quot;Luft vor der Rückkehr im Jahr 2023?",
+    "correct_answer": "4. September 2013",
+    "incorrect_answers": [
+      "25. Dezember 2010",
+      "28. März 1999",
+      "4. November 2021"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Mythologie",
+    "question": "Mit welchem ​​Tier schlief Königin Pasiphae, bevor sie den Minotaurus in der griechischen Mythologie zur Welt brachte?",
+    "correct_answer": "Stier",
+    "incorrect_answers": [
+      "Schwein",
+      "Ochse",
+      "Pferd"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "In welchem ​​Jahr wurde das Kartenspiel Magie: The Gathering zum ersten Mal eingeführt?",
+    "correct_answer": "1993",
+    "incorrect_answers": [
+      "1987",
+      "1998",
+      "2003"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wie heißt das Gerät, der unendliche Energie im Anime & quot; Dimension w & quot;?",
+    "correct_answer": "Spulen",
+    "incorrect_answers": [
+      "Kabel",
+      "Sammler",
+      "Tesla"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Wer spielt die Nemesis in den Resident Evil -Filmen?",
+    "correct_answer": "Matthew Taylor",
+    "incorrect_answers": [
+      "Jason Dip",
+      "Eric Mabius",
+      "Jimmy Matts"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Einer der frühen Prototypen des Sega Dreamcast -Controllers ähnelte der der folgenden?",
+    "correct_answer": "Fernseh -Fernbedienung",
+    "incorrect_answers": [
+      "Tablette",
+      "Fön",
+      "Flip -Telefon"
     ]
   },
   {
     "type": "multiple",
     "level": 5,
-    "category": "Geschichte",
-    "question": "Der böhmische Revolte (1618-1620) begann, nachdem die Protestanten in Prag, was für ihre katholischen Regentien der Lords getan hat?",
-    "correct_answer": "Warf sie aus einem Fenster",
+    "category": "Wissenschaft & amp;Natur",
+    "question": "Wie heißt der wissenschaftliche Name des Roten Fuchs?",
+    "correct_answer": "Vulpes Vulpes",
     "incorrect_answers": [
-      "Beleidigte ihre Mütter",
-      "Sperrte sie in Aktienaden",
-      "Hängte sie."
+      "Vulpes Redus",
+      "Roter Fuchs",
+      "Vulpes Vulpie"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Wissenschaft & amp;Natur",
-    "question": "Welcher dieser Wissenschaftler führte das Goldfolienexperiment durch, das zu dem Schluss kam, dass Atome hauptsächlich aus leerem Raum bestehen?",
-    "correct_answer": "Ernest Rutherford",
+    "question": "Welcher Planet hat den \"Viking 1\" gemacht?Raumschiff Senden von Oberflächenbildern von 1976?",
+    "correct_answer": "Mars",
     "incorrect_answers": [
-      "Joseph John Thomson",
-      "Archimedes",
-      "Niels Henrik David Bohr"
+      "Saturn",
+      "Jupiter",
+      "Venus"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Wendy O. Koopa erschien in den Super Mario DiC -Cartoons, aber was war sie bekannt?",
+    "correct_answer": "Kootie Pie",
+    "incorrect_answers": [
+      "Süße Kuchen",
+      "Wendy Pie",
+      "Honigkuchen"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welche dieser Songs von Skrillex enthält Fatman Scoop als Nebenkünstler?",
+    "correct_answer": "Aussparung",
+    "incorrect_answers": [
+      "Alles ist fair in Liebe und Brostep",
+      "Rock n Roll (wird Sie zum Berg bringen)",
+      "Beängstigende Monster und schöne Sprites"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Unterhaltung",
-    "question": "Welches dieser Chefs sind im Spiel \"Terraria\" vor der Hardmode-Chefs?",
-    "correct_answer": "Auge von Cthulhu",
+    "question": "Wer wird zugeschrieben, dass er die erste Videospiel -Osterei der Welt erstellt hat?",
+    "correct_answer": "Warren Robinett",
     "incorrect_answers": [
-      "Plantera",
-      "Skeletron Prime",
-      "Der Zerstörer"
+      "Julius Smith",
+      "Will Crowther",
+      "Don Woods"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 1,
+    "category": "Unterhaltung",
+    "question": "Welches Elite -Four -Mitglied aus der ersten Generation von Pok & Eacute; Mon wurde der Champion in der nächsten Generation?",
+    "correct_answer": "Lanze",
+    "incorrect_answers": [
+      "Agatha",
+      "Bruno",
+      "Lorelei"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Wissenschaft",
+    "question": "Welche der folgenden Informationen ist die älteste dieser Computer bis zum Veröffentlichungsdatum?",
+    "correct_answer": "TRS-80",
+    "incorrect_answers": [
+      "Commodore 64",
+      "ZX -Spektrum",
+      "Apfel 3"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Was ist kein spielbares Rennen in \"Final Fantasy XIV: Ein Reich wiedergeboren\"?",
+    "correct_answer": "Hume",
+    "incorrect_answers": [
+      "Miqo &#039; te",
+      "Lalafell",
+      "Roegadyn"
     ]
   },
   {
     "type": "multiple",
     "level": 3,
     "category": "Wissenschaft & amp;Natur",
-    "question": "Wer hat in den 1950er Jahren den ersten erfolgreichen Polio -Impfstoff entwickelt?",
-    "correct_answer": "Jonas Salk",
+    "question": "Welches der folgenden Raumfahrzeuge hat den Mond nie berührt?",
+    "correct_answer": "Mariner 4",
     "incorrect_answers": [
-      "John F. Enders",
-      "Thomas Weller",
-      "Frederick Robbins"
+      "Apollo 11",
+      "Luna 2",
+      "Smart-1"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 5,
+    "category": "Fahrzeuge",
+    "question": "Welche Art von Zug war Stepney, ein Zug auf der Bluebell Railway, der für seinen Auftritt in \"The Railway Series\" bemerkt wurde?",
+    "correct_answer": "Lb & amp; scr a1x",
+    "incorrect_answers": [
+      "Lb & amp; scr e2",
+      "Lb & amp; scr j1",
+      "Lb & amp; scr d1"
+    ]
+  },
+  {
+    "type": "multiple",
+    "level": 3,
+    "category": "Unterhaltung",
+    "question": "Was war das erste interaktive Filmvideospiel?",
+    "correct_answer": "Astrongürtel",
+    "incorrect_answers": [
+      "Drachenverschluss",
+      "Würfelquest",
+      "M.A.C.H.3"
     ]
   }
 ]
